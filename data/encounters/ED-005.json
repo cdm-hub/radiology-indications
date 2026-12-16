@@ -1,0 +1,132 @@
+{
+  "encounter_id": "ED-005",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T10:15",
+  "patient": {
+    "mrn": "SYN100005",
+    "age": 34,
+    "sex": "F"
+  },
+  "order": {
+    "order_id": "ORD-5505",
+    "exam": "CTA Chest (pulmonary embolism protocol)",
+    "modality": "CT",
+    "laterality": null,
+    "indication": "Shortness of breath",
+    "ordered_at": "2026-12-15T11:02",
+    "ordering_provider": "Synthetic ED Physician B"
+  },
+  "scribe_note": {
+    "chief_complaint": "Chest pain and shortness of breath.",
+    "hpi": "34-year-old woman on combined oral contraceptives, 2 weeks after right knee arthroscopy, presents with sharp right-sided chest pain that is worse with deep breaths and shortness of breath since yesterday morning. No cough or fever. No hemoptysis. Has been less mobile since surgery.",
+    "exam": "T 37.0 C, HR 112, RR 22, BP 124/80, SpO2 93% RA. Lungs clear bilaterally. Right knee with healing portal incisions, mild effusion. Calves soft, no asymmetry.",
+    "assessment_plan": "Concern for pulmonary embolism: tachycardic, hypoxic, recent surgery and estrogen use. D-dimer elevated. CTA chest PE protocol."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "Where is the pain?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Right side, here, under my breast. It stabs when I breathe in."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "When did it start?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Yesterday morning when I woke up."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "You had knee surgery recently?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Two weeks ago, a scope on my right knee."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Migraine without aura"
+    ],
+    "medications": [
+      {
+        "name": "Norethindrone-ethinyl estradiol",
+        "sig": "1 tab PO daily",
+        "status": "active"
+      },
+      {
+        "name": "Sumatriptan",
+        "sig": "50 mg PO PRN",
+        "status": "active"
+      }
+    ],
+    "allergies": [
+      {
+        "substance": "Penicillin",
+        "reaction": "hives",
+        "severity": "moderate"
+      }
+    ],
+    "labs": [
+      {
+        "name": "D-dimer",
+        "value": "1.84",
+        "unit": "ug/mL FEU",
+        "ref_range": "<0.5",
+        "flag": "H",
+        "resulted_at": "2026-12-15T10:40"
+      },
+      {
+        "name": "hCG",
+        "value": "Negative",
+        "unit": "",
+        "ref_range": "Negative",
+        "flag": "",
+        "resulted_at": "2026-12-15T10:40"
+      },
+      {
+        "name": "WBC",
+        "value": "9.1",
+        "unit": "K/uL",
+        "ref_range": "4.0-11.0",
+        "flag": "",
+        "resulted_at": "2026-12-15T10:40"
+      },
+      {
+        "name": "Creatinine",
+        "value": "0.8",
+        "unit": "mg/dL",
+        "ref_range": "0.5-1.0",
+        "flag": "",
+        "resulted_at": "2026-12-15T10:40"
+      },
+      {
+        "name": "eGFR",
+        "value": "98",
+        "unit": "mL/min/1.73m2",
+        "ref_range": ">60",
+        "flag": "",
+        "resulted_at": "2026-12-15T10:40"
+      }
+    ],
+    "prior_imaging": [
+      {
+        "id": "PI-1",
+        "date": "2026-11-20",
+        "exam": "MR Right Knee without contrast",
+        "impression": "Bucket-handle tear of the medial meniscus. Small joint effusion."
+      }
+    ],
+    "surgical_history": [
+      {
+        "id": "SX-1",
+        "procedure": "Right knee arthroscopy with partial medial meniscectomy",
+        "date": "2026-12-01"
+      }
+    ]
+  }
+}

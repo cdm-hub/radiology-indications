@@ -1,0 +1,55 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Periumbilical pain migrating to the right lower quadrant x18h with anorexia, fever (38.1 C), and WBC 13.4; evaluate for acute appendicitis (right ovarian pathology less likely).",
+    "problem_of_concern": "right lower quadrant pain",
+    "evaluate_for": [
+      "acute appendicitis",
+      "right ovarian pathology"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Periumbilical pain migrating to the right lower quadrant",
+        "source": "note",
+        "quote": "has moved to the right lower abdomen"
+      },
+      {
+        "role": "side",
+        "fact": "right",
+        "source": "transcript",
+        "quote": "Now it's all down here on the right."
+      },
+      {
+        "role": "duration",
+        "fact": "x18h",
+        "source": "note",
+        "quote": "about 18 hours ago"
+      },
+      {
+        "role": "modifier",
+        "fact": "anorexia",
+        "source": "note",
+        "quote": "Associated anorexia and one episode of vomiting."
+      },
+      {
+        "role": "modifier",
+        "fact": "fever 38.1 C",
+        "source": "note",
+        "quote": "T 38.1 C"
+      },
+      {
+        "role": "lab",
+        "fact": "WBC 13.4",
+        "source": "chart",
+        "quote": "WBC 13.4 K/uL"
+      }
+    ],
+    "lateralizing_complaint": true,
+    "documented_side": "right",
+    "order_indication_fit": "nonspecific",
+    "order_fit_explanation": "'Abdominal pain' is generic; the note describes classic appendicitis.",
+    "relevant_prior_imaging_ids": [],
+    "relevant_surgery_ids": []
+  }
+}

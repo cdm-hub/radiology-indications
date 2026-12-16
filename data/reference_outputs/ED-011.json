@@ -1,0 +1,55 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Constant right upper quadrant pain x10h after a fatty meal with fever (38.3 C), positive Murphy sign, and WBC 15.1, prior postprandial episodes; evaluate for acute calculous cholecystitis.",
+    "problem_of_concern": "right upper quadrant pain",
+    "evaluate_for": [
+      "acute calculous cholecystitis",
+      "choledocholithiasis"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Constant right upper quadrant pain",
+        "source": "note",
+        "quote": "constant right upper quadrant pain that began about 10 hours ago after a fatty dinner"
+      },
+      {
+        "role": "duration",
+        "fact": "x10h",
+        "source": "note",
+        "quote": "began about 10 hours ago"
+      },
+      {
+        "role": "modifier",
+        "fact": "fever 38.3 C",
+        "source": "note",
+        "quote": "T 38.3 C"
+      },
+      {
+        "role": "exam",
+        "fact": "positive Murphy sign",
+        "source": "note",
+        "quote": "Tender right upper quadrant with positive Murphy sign."
+      },
+      {
+        "role": "lab",
+        "fact": "WBC 15.1",
+        "source": "chart",
+        "quote": "WBC 15.1 K/uL"
+      },
+      {
+        "role": "history",
+        "fact": "prior postprandial episodes",
+        "source": "note",
+        "quote": "She has had similar shorter episodes after meals over the past few months."
+      }
+    ],
+    "lateralizing_complaint": false,
+    "documented_side": "right",
+    "order_indication_fit": "matches",
+    "order_fit_explanation": "Order already names suspected cholecystitis.",
+    "relevant_prior_imaging_ids": [],
+    "relevant_surgery_ids": []
+  }
+}

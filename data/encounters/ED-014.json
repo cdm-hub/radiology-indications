@@ -1,0 +1,126 @@
+{
+  "encounter_id": "ED-014",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T17:45",
+  "patient": {
+    "mrn": "SYN100014",
+    "age": 61,
+    "sex": "M"
+  },
+  "order": {
+    "order_id": "ORD-5514",
+    "exam": "MRI Lumbar Spine without and with contrast",
+    "modality": "MR",
+    "laterality": null,
+    "indication": "Low back pain",
+    "ordered_at": "2026-12-15T18:30",
+    "ordering_provider": "Synthetic ED Physician A"
+  },
+  "scribe_note": {
+    "chief_complaint": "Back pain and trouble urinating.",
+    "hpi": "61-year-old man with non-small cell lung cancer treated in 2025 presents with 1 week of worsening low back pain, now with numbness in the groin and inner thighs since yesterday and inability to urinate since this morning. Both legs feel weak, worse on the left. No trauma. Night pain present.",
+    "exam": "Decreased sensation to pinprick in the perineum and bilateral medial thighs. Hip flexion 4/5 on the left, 4+/5 on the right. Decreased rectal tone. Bladder scan 650 mL. Ankle reflexes diminished bilaterally.",
+    "assessment_plan": "Concern for cauda equina syndrome, possibly from epidural metastatic disease given cancer history. Emergent MRI lumbar spine with and without contrast. Foley placed. Dexamethasone if mass confirmed; spine surgery and oncology consults."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "When did you last urinate?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Last night. I've been trying all morning and nothing comes."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Any numbness?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Down here, between my legs and on the inside of my thighs. Started yesterday."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Non-small cell lung cancer, RUL, stage IIB, s/p lobectomy and adjuvant chemotherapy 2025",
+      "COPD",
+      "Hypertension"
+    ],
+    "medications": [
+      {
+        "name": "Tiotropium",
+        "sig": "18 mcg inhaled daily",
+        "status": "active"
+      },
+      {
+        "name": "Lisinopril",
+        "sig": "10 mg PO daily",
+        "status": "active"
+      },
+      {
+        "name": "Aspirin",
+        "sig": "81 mg PO daily",
+        "status": "active"
+      }
+    ],
+    "allergies": [
+      {
+        "substance": "Gadolinium-based contrast",
+        "reaction": "nausea and flushing",
+        "severity": "mild"
+      }
+    ],
+    "labs": [
+      {
+        "name": "Creatinine",
+        "value": "0.9",
+        "unit": "mg/dL",
+        "ref_range": "0.7-1.3",
+        "flag": "",
+        "resulted_at": "2026-12-15T18:00"
+      },
+      {
+        "name": "eGFR",
+        "value": "95",
+        "unit": "mL/min/1.73m2",
+        "ref_range": ">60",
+        "flag": "",
+        "resulted_at": "2026-12-15T18:00"
+      },
+      {
+        "name": "WBC",
+        "value": "8.2",
+        "unit": "K/uL",
+        "ref_range": "4.0-11.0",
+        "flag": "",
+        "resulted_at": "2026-12-15T18:00"
+      }
+    ],
+    "prior_imaging": [
+      {
+        "id": "PI-1",
+        "date": "2026-08-14",
+        "exam": "PET/CT Skull Base to Mid-Thigh",
+        "impression": "Postsurgical changes of right upper lobectomy. No FDG-avid recurrent or metastatic disease."
+      },
+      {
+        "id": "PI-2",
+        "date": "2023-02-06",
+        "exam": "MRI Lumbar Spine without contrast",
+        "impression": "Mild L4-L5 disc bulge without stenosis."
+      }
+    ],
+    "surgical_history": [
+      {
+        "id": "SX-1",
+        "procedure": "Right upper lobectomy (VATS)",
+        "date": "2025-02"
+      },
+      {
+        "id": "SX-2",
+        "procedure": "Appendectomy",
+        "date": "1980"
+      }
+    ]
+  }
+}

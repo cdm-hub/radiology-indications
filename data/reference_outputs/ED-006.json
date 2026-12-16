@@ -1,0 +1,58 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Acute left face and arm weakness with dysarthria and rightward gaze deviation, last known well 07:40, NIHSS 9, on aspirin and clopidogrel; evaluate for right MCA large vessel occlusion and intracranial hemorrhage.",
+    "problem_of_concern": "acute stroke symptoms",
+    "evaluate_for": [
+      "right MCA large vessel occlusion",
+      "intracranial hemorrhage"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "left face and arm weakness with dysarthria",
+        "source": "note",
+        "quote": "Left lower facial droop, left arm drift to bed within 5 seconds"
+      },
+      {
+        "role": "side",
+        "fact": "left (symptoms)",
+        "source": "note",
+        "quote": "He is unable to lift his left arm."
+      },
+      {
+        "role": "duration",
+        "fact": "last known well 07:40",
+        "source": "note",
+        "quote": "last known well at 07:40"
+      },
+      {
+        "role": "exam",
+        "fact": "rightward gaze deviation",
+        "source": "note",
+        "quote": "Gaze deviated to the right."
+      },
+      {
+        "role": "exam",
+        "fact": "NIHSS 9",
+        "source": "note",
+        "quote": "NIHSS 9"
+      },
+      {
+        "role": "modifier",
+        "fact": "on aspirin and clopidogrel",
+        "source": "transcript",
+        "quote": "Just the aspirin and the Plavix."
+      }
+    ],
+    "lateralizing_complaint": true,
+    "documented_side": "left",
+    "order_indication_fit": "matches",
+    "order_fit_explanation": "Code stroke order matches the note.",
+    "relevant_prior_imaging_ids": [
+      "PI-2",
+      "PI-1"
+    ],
+    "relevant_surgery_ids": []
+  }
+}

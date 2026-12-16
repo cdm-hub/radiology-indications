@@ -1,0 +1,159 @@
+{
+  "encounter_id": "ED-001",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T07:52",
+  "patient": {
+    "mrn": "SYN100001",
+    "age": 78,
+    "sex": "F"
+  },
+  "order": {
+    "order_id": "ORD-5501",
+    "exam": "CT Head without contrast",
+    "modality": "CT",
+    "laterality": null,
+    "indication": "Head trauma, minor (GCS 13-15)",
+    "ordered_at": "2026-12-15T08:20",
+    "ordering_provider": "Synthetic ED Physician A"
+  },
+  "scribe_note": {
+    "chief_complaint": "Confusion.",
+    "hpi": "78-year-old woman with atrial fibrillation on apixaban, hypertension and CKD stage 3 brought in by her daughter for increasing confusion over the past 2 days. Daughter reports she has been mixing up her medications and did not recognize her grandson yesterday. She has had burning with urination and urinary frequency for about 4 days. No reported fall and no known head strike; daughter lives with her and states she has not fallen. No headache, vomiting, or new weakness. Temperature at home 101.1 F last night.",
+    "exam": "T 38.4 C, HR 104 irregular, BP 128/70, SpO2 96% RA. Oriented to self only, inattentive, follows simple commands. No scalp hematoma or facial bruising. Pupils equal and reactive. Moves all four extremities symmetrically, no facial droop, no pronator drift. Mild suprapubic tenderness.",
+    "assessment_plan": "Acute encephalopathy, likely delirium from urinary tract infection; on anticoagulation, so will obtain CT head to exclude intracranial hemorrhage or other acute intracranial process. UA, urine culture, blood cultures, ceftriaxone."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "What brings her in today?"
+    },
+    {
+      "speaker": "Family",
+      "text": "She's just not herself. The last two days she's been really confused, she didn't even know who my son was yesterday."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Has she had any falls, or hit her head at all?"
+    },
+    {
+      "speaker": "Family",
+      "text": "No, no falls. I'm with her all the time, she hasn't fallen."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Any complaints about urinating?"
+    },
+    {
+      "speaker": "Family",
+      "text": "She's been saying it burns when she pees, maybe four days now. And she had a fever last night, 101."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "She's on Eliquis for her heart rhythm, correct?"
+    },
+    {
+      "speaker": "Family",
+      "text": "Yes, twice a day."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Atrial fibrillation",
+      "Hypertension",
+      "Chronic kidney disease stage 3a",
+      "Osteoarthritis"
+    ],
+    "medications": [
+      {
+        "name": "Apixaban",
+        "sig": "5 mg PO BID",
+        "status": "active"
+      },
+      {
+        "name": "Metoprolol succinate",
+        "sig": "50 mg PO daily",
+        "status": "active"
+      },
+      {
+        "name": "Lisinopril",
+        "sig": "10 mg PO daily",
+        "status": "active"
+      }
+    ],
+    "allergies": [
+      {
+        "substance": "Sulfa antibiotics",
+        "reaction": "rash",
+        "severity": "mild"
+      }
+    ],
+    "labs": [
+      {
+        "name": "WBC",
+        "value": "14.2",
+        "unit": "K/uL",
+        "ref_range": "4.0-11.0",
+        "flag": "H",
+        "resulted_at": "2026-12-15T08:31"
+      },
+      {
+        "name": "Lactate",
+        "value": "2.1",
+        "unit": "mmol/L",
+        "ref_range": "0.5-2.0",
+        "flag": "H",
+        "resulted_at": "2026-12-15T08:31"
+      },
+      {
+        "name": "Creatinine",
+        "value": "1.3",
+        "unit": "mg/dL",
+        "ref_range": "0.6-1.1",
+        "flag": "H",
+        "resulted_at": "2026-12-15T08:40"
+      },
+      {
+        "name": "eGFR",
+        "value": "41",
+        "unit": "mL/min/1.73m2",
+        "ref_range": ">60",
+        "flag": "L",
+        "resulted_at": "2026-12-15T08:40"
+      },
+      {
+        "name": "Sodium",
+        "value": "133",
+        "unit": "mmol/L",
+        "ref_range": "135-145",
+        "flag": "L",
+        "resulted_at": "2026-12-15T08:40"
+      }
+    ],
+    "prior_imaging": [
+      {
+        "id": "PI-1",
+        "date": "2023-05-02",
+        "exam": "CT Head without contrast",
+        "impression": "No acute intracranial abnormality. Moderate chronic small vessel ischemic change and mild generalized volume loss."
+      },
+      {
+        "id": "PI-2",
+        "date": "2024-11-18",
+        "exam": "XR Chest 2 views",
+        "impression": "No acute cardiopulmonary process. Mild cardiomegaly."
+      }
+    ],
+    "surgical_history": [
+      {
+        "id": "SX-1",
+        "procedure": "Right total knee arthroplasty",
+        "date": "2019"
+      },
+      {
+        "id": "SX-2",
+        "procedure": "Cholecystectomy",
+        "date": "2008"
+      }
+    ]
+  }
+}

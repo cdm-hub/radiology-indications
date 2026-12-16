@@ -1,0 +1,98 @@
+{
+  "encounter_id": "ED-009",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T21:05",
+  "patient": {
+    "mrn": "SYN100009",
+    "age": 29,
+    "sex": "M"
+  },
+  "order": {
+    "order_id": "ORD-5509",
+    "exam": "CT Abdomen and Pelvis without contrast (stone protocol)",
+    "modality": "CT",
+    "laterality": null,
+    "indication": "Flank pain",
+    "ordered_at": "2026-12-15T21:25",
+    "ordering_provider": "Synthetic ED Physician B"
+  },
+  "scribe_note": {
+    "chief_complaint": "Flank pain.",
+    "hpi": "29-year-old man with no medical history presents with flank pain that started suddenly about 3 hours ago while at work. Pain comes in waves, 8/10, with nausea but no vomiting. No fever. No dysuria. No prior kidney stones. Father has kidney stones.",
+    "exam": "T 36.9 C, HR 92, BP 138/84. Uncomfortable, pacing the room. CVA tenderness present. Abdomen soft and nontender.",
+    "assessment_plan": "Presumed renal colic. Microscopic hematuria on UA. CT stone protocol. Ketorolac and ondansetron."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "Where's the pain?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "It's here in my back, kind of around the side. It comes and goes, really bad."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "How long has it been going on?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Since about six, so like three hours."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Okay, I'm going to press here. Tell me if it hurts."
+    },
+    {
+      "speaker": "Patient",
+      "text": "Yeah, that's it, that's the spot."
+    }
+  ],
+  "chart": {
+    "problem_list": [],
+    "medications": [],
+    "allergies": [
+      {
+        "substance": "Iodinated contrast media",
+        "reaction": "hives",
+        "severity": "moderate"
+      }
+    ],
+    "labs": [
+      {
+        "name": "UA RBC",
+        "value": "10-20",
+        "unit": "/hpf",
+        "ref_range": "0-2",
+        "flag": "H",
+        "resulted_at": "2026-12-15T21:20"
+      },
+      {
+        "name": "WBC",
+        "value": "9.8",
+        "unit": "K/uL",
+        "ref_range": "4.0-11.0",
+        "flag": "",
+        "resulted_at": "2026-12-15T21:20"
+      },
+      {
+        "name": "Creatinine",
+        "value": "1.0",
+        "unit": "mg/dL",
+        "ref_range": "0.7-1.3",
+        "flag": "",
+        "resulted_at": "2026-12-15T21:20"
+      },
+      {
+        "name": "eGFR",
+        "value": "101",
+        "unit": "mL/min/1.73m2",
+        "ref_range": ">60",
+        "flag": "",
+        "resulted_at": "2026-12-15T21:20"
+      }
+    ],
+    "prior_imaging": [],
+    "surgical_history": []
+  }
+}

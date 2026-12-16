@@ -1,0 +1,60 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Right calf pain and swelling x3 days after a 14-hour flight, calf 3 cm larger than left, metastatic prostate cancer, D-dimer elevated; evaluate for right lower extremity DVT.",
+    "problem_of_concern": "right calf swelling",
+    "evaluate_for": [
+      "right lower extremity deep vein thrombosis"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Right calf pain and swelling",
+        "source": "note",
+        "quote": "3 days of right calf pain and swelling"
+      },
+      {
+        "role": "side",
+        "fact": "right",
+        "source": "transcript",
+        "quote": "The right one. It's tight and sore in the calf."
+      },
+      {
+        "role": "duration",
+        "fact": "x3 days",
+        "source": "note",
+        "quote": "3 days of right calf pain and swelling"
+      },
+      {
+        "role": "modifier",
+        "fact": "after a 14-hour flight",
+        "source": "note",
+        "quote": "the day after returning from a 14-hour flight from Tokyo"
+      },
+      {
+        "role": "exam",
+        "fact": "calf 3 cm larger than left",
+        "source": "note",
+        "quote": "Right calf circumference 3 cm greater than left"
+      },
+      {
+        "role": "history",
+        "fact": "metastatic prostate cancer",
+        "source": "chart",
+        "quote": "Prostate adenocarcinoma, metastatic to bone"
+      },
+      {
+        "role": "lab",
+        "fact": "D-dimer elevated",
+        "source": "chart",
+        "quote": "D-dimer 2.4 ug/mL FEU"
+      }
+    ],
+    "lateralizing_complaint": true,
+    "documented_side": "right",
+    "order_indication_fit": "nonspecific",
+    "order_fit_explanation": "'Leg swelling' is generic; the concern is DVT, and the order is for the wrong side.",
+    "relevant_prior_imaging_ids": [],
+    "relevant_surgery_ids": []
+  }
+}

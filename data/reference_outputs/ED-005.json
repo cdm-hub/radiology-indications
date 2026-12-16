@@ -1,0 +1,56 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Acute right pleuritic chest pain and dyspnea x1 day with tachycardia (HR 112) and SpO2 93%, on oral contraceptives, 2 weeks after right knee arthroscopy, D-dimer elevated; evaluate for pulmonary embolism.",
+    "problem_of_concern": "pleuritic chest pain and dyspnea",
+    "evaluate_for": [
+      "pulmonary embolism"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "right pleuritic chest pain and dyspnea",
+        "source": "note",
+        "quote": "sharp right-sided chest pain that is worse with deep breaths and shortness of breath since yesterday morning"
+      },
+      {
+        "role": "duration",
+        "fact": "x1 day",
+        "source": "transcript",
+        "quote": "Yesterday morning when I woke up."
+      },
+      {
+        "role": "modifier",
+        "fact": "HR 112, SpO2 93%",
+        "source": "note",
+        "quote": "HR 112, RR 22, BP 124/80, SpO2 93% RA"
+      },
+      {
+        "role": "history",
+        "fact": "on oral contraceptives",
+        "source": "note",
+        "quote": "on combined oral contraceptives"
+      },
+      {
+        "role": "history",
+        "fact": "2 weeks after right knee arthroscopy",
+        "source": "note",
+        "quote": "2 weeks after right knee arthroscopy"
+      },
+      {
+        "role": "lab",
+        "fact": "D-dimer elevated",
+        "source": "chart",
+        "quote": "D-dimer 1.84 ug/mL FEU"
+      }
+    ],
+    "lateralizing_complaint": false,
+    "documented_side": "right",
+    "order_indication_fit": "nonspecific",
+    "order_fit_explanation": "'Shortness of breath' is generic; the concern is PE, which fits the protocol ordered.",
+    "relevant_prior_imaging_ids": [],
+    "relevant_surgery_ids": [
+      "SX-1"
+    ]
+  }
+}

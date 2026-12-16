@@ -1,0 +1,123 @@
+{
+  "encounter_id": "ED-011",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T06:30",
+  "patient": {
+    "mrn": "SYN100011",
+    "age": 45,
+    "sex": "F"
+  },
+  "order": {
+    "order_id": "ORD-5511",
+    "exam": "US Abdomen Limited (RUQ)",
+    "modality": "US",
+    "laterality": null,
+    "indication": "RUQ pain, suspected cholecystitis",
+    "ordered_at": "2026-12-15T06:55",
+    "ordering_provider": "Synthetic ED Physician A"
+  },
+  "scribe_note": {
+    "chief_complaint": "Right upper abdominal pain.",
+    "hpi": "45-year-old woman presents with constant right upper quadrant pain that began about 10 hours ago after a fatty dinner, radiating to the right shoulder blade, with nausea and two episodes of vomiting. She has had similar shorter episodes after meals over the past few months. Felt feverish overnight.",
+    "exam": "T 38.3 C, HR 100. Tender right upper quadrant with positive Murphy sign. No jaundice. No rebound.",
+    "assessment_plan": "Suspected acute calculous cholecystitis. RUQ ultrasound. Lipase normal, LFTs mildly elevated alkaline phosphatase, bilirubin normal. IV antibiotics, surgery consult if confirmed."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "When did it start?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "After dinner last night, around eight. We had fried chicken."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Has this happened before?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "A few times, but it always went away in an hour or so."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Obesity (BMI 34)",
+      "Prediabetes"
+    ],
+    "medications": [],
+    "allergies": [
+      {
+        "substance": "Codeine",
+        "reaction": "nausea",
+        "severity": "mild"
+      }
+    ],
+    "labs": [
+      {
+        "name": "WBC",
+        "value": "15.1",
+        "unit": "K/uL",
+        "ref_range": "4.0-11.0",
+        "flag": "H",
+        "resulted_at": "2026-12-15T06:45"
+      },
+      {
+        "name": "Alkaline phosphatase",
+        "value": "142",
+        "unit": "U/L",
+        "ref_range": "35-104",
+        "flag": "H",
+        "resulted_at": "2026-12-15T06:45"
+      },
+      {
+        "name": "Total bilirubin",
+        "value": "0.9",
+        "unit": "mg/dL",
+        "ref_range": "0.2-1.2",
+        "flag": "",
+        "resulted_at": "2026-12-15T06:45"
+      },
+      {
+        "name": "Lipase",
+        "value": "32",
+        "unit": "U/L",
+        "ref_range": "13-60",
+        "flag": "",
+        "resulted_at": "2026-12-15T06:45"
+      },
+      {
+        "name": "hCG",
+        "value": "Negative",
+        "unit": "",
+        "ref_range": "Negative",
+        "flag": "",
+        "resulted_at": "2026-12-15T06:45"
+      },
+      {
+        "name": "Creatinine",
+        "value": "0.8",
+        "unit": "mg/dL",
+        "ref_range": "0.5-1.0",
+        "flag": "",
+        "resulted_at": "2026-12-15T06:45"
+      },
+      {
+        "name": "eGFR",
+        "value": "91",
+        "unit": "mL/min/1.73m2",
+        "ref_range": ">60",
+        "flag": "",
+        "resulted_at": "2026-12-15T06:45"
+      }
+    ],
+    "prior_imaging": [],
+    "surgical_history": [
+      {
+        "id": "SX-1",
+        "procedure": "Cesarean section",
+        "date": "2012"
+      }
+    ]
+  }
+}
