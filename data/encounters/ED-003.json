@@ -1,0 +1,125 @@
+{
+  "encounter_id": "ED-003",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T13:05",
+  "patient": {
+    "mrn": "SYN100003",
+    "age": 65,
+    "sex": "M"
+  },
+  "order": {
+    "order_id": "ORD-5503",
+    "exam": "US Venous Duplex Lower Extremity, Unilateral",
+    "modality": "US",
+    "laterality": "left",
+    "indication": "Leg swelling",
+    "ordered_at": "2026-12-15T13:30",
+    "ordering_provider": "Synthetic ED Physician C"
+  },
+  "scribe_note": {
+    "chief_complaint": "Right calf swelling.",
+    "hpi": "65-year-old man with metastatic prostate cancer on androgen deprivation therapy presents with 3 days of right calf pain and swelling. Symptoms started the day after returning from a 14-hour flight from Tokyo. No chest pain or shortness of breath. No trauma to the leg. No prior blood clots.",
+    "exam": "HR 88, SpO2 98% RA. Right calf circumference 3 cm greater than left, measured 10 cm below the tibial tuberosity. Pitting edema of the right lower leg to the knee. Tenderness along the right calf. Left leg normal.",
+    "assessment_plan": "Concern for right lower extremity DVT; Wells score high (active cancer, calf asymmetry >3 cm, pitting edema confined to symptomatic leg). Venous duplex of the right leg. Will start anticoagulation if positive."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "Which leg is bothering you?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "The right one. It's tight and sore in the calf."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "When did it start?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Three days ago, the day after I flew back from Tokyo."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Any trouble breathing or chest pain?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "No, nothing like that."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Prostate adenocarcinoma, metastatic to bone",
+      "Hypertension",
+      "Hyperlipidemia"
+    ],
+    "medications": [
+      {
+        "name": "Leuprolide",
+        "sig": "22.5 mg IM every 3 months",
+        "status": "active"
+      },
+      {
+        "name": "Amlodipine",
+        "sig": "5 mg PO daily",
+        "status": "active"
+      },
+      {
+        "name": "Atorvastatin",
+        "sig": "40 mg PO daily",
+        "status": "active"
+      }
+    ],
+    "allergies": [],
+    "labs": [
+      {
+        "name": "WBC",
+        "value": "7.9",
+        "unit": "K/uL",
+        "ref_range": "4.0-11.0",
+        "flag": "",
+        "resulted_at": "2026-12-15T13:20"
+      },
+      {
+        "name": "Creatinine",
+        "value": "0.9",
+        "unit": "mg/dL",
+        "ref_range": "0.7-1.3",
+        "flag": "",
+        "resulted_at": "2026-12-15T13:20"
+      },
+      {
+        "name": "eGFR",
+        "value": "92",
+        "unit": "mL/min/1.73m2",
+        "ref_range": ">60",
+        "flag": "",
+        "resulted_at": "2026-12-15T13:20"
+      },
+      {
+        "name": "D-dimer",
+        "value": "2.4",
+        "unit": "ug/mL FEU",
+        "ref_range": "<0.5",
+        "flag": "H",
+        "resulted_at": "2026-12-15T13:20"
+      }
+    ],
+    "prior_imaging": [
+      {
+        "id": "PI-1",
+        "date": "2026-09-03",
+        "exam": "NM Bone Scan Whole Body",
+        "impression": "Multiple osseous metastases in the spine and pelvis, stable from prior."
+      },
+      {
+        "id": "PI-2",
+        "date": "2026-09-03",
+        "exam": "CT Abdomen and Pelvis with contrast",
+        "impression": "Stable sclerotic osseous metastases. No lymphadenopathy. No pelvic mass."
+      }
+    ],
+    "surgical_history": []
+  }
+}

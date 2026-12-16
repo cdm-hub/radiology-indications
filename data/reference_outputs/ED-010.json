@@ -1,0 +1,51 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Ground-level fall with occipital head strike 2h ago, no LOC, GCS 15 with occipital scalp hematoma, on warfarin (INR 3.4); evaluate for intracranial hemorrhage.",
+    "problem_of_concern": "head trauma on anticoagulation",
+    "evaluate_for": [
+      "intracranial hemorrhage",
+      "skull fracture"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Ground-level fall with occipital head strike",
+        "source": "note",
+        "quote": "fell backwards, striking the back of his head on the floor"
+      },
+      {
+        "role": "duration",
+        "fact": "2h ago",
+        "source": "note",
+        "quote": "about 2 hours ago"
+      },
+      {
+        "role": "modifier",
+        "fact": "no LOC",
+        "source": "note",
+        "quote": "No loss of consciousness."
+      },
+      {
+        "role": "exam",
+        "fact": "GCS 15 with occipital scalp hematoma",
+        "source": "note",
+        "quote": "3 cm occipital scalp hematoma without laceration"
+      },
+      {
+        "role": "modifier",
+        "fact": "on warfarin (INR 3.4)",
+        "source": "chart",
+        "quote": "INR 3.4"
+      }
+    ],
+    "lateralizing_complaint": false,
+    "documented_side": "not_applicable",
+    "order_indication_fit": "matches",
+    "order_fit_explanation": "Head trauma matches the documented fall with head strike.",
+    "relevant_prior_imaging_ids": [
+      "PI-1"
+    ],
+    "relevant_surgery_ids": []
+  }
+}

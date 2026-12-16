@@ -1,0 +1,116 @@
+{
+  "encounter_id": "ED-002",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T02:10",
+  "patient": {
+    "mrn": "SYN100002",
+    "age": 42,
+    "sex": "M"
+  },
+  "order": {
+    "order_id": "ORD-5502",
+    "exam": "CT Abdomen and Pelvis without contrast (stone protocol)",
+    "modality": "CT",
+    "laterality": null,
+    "indication": "Abdominal pain",
+    "ordered_at": "2026-12-15T02:35",
+    "ordering_provider": "Synthetic ED Physician B"
+  },
+  "scribe_note": {
+    "chief_complaint": "Right flank pain.",
+    "hpi": "42-year-old man with a history of kidney stones presents with sudden right flank pain that began about 5 hours ago, waking him from sleep. Pain is colicky, 9/10, and radiates to the right groin. He has vomited three times. He noticed pink urine about an hour ago. No fever or chills. Prior stone in 2021 on the left passed spontaneously.",
+    "exam": "T 37.1 C, HR 98, BP 152/90. Uncomfortable, writhing. Right costovertebral angle tenderness. Abdomen soft, nontender, no rebound or guarding.",
+    "assessment_plan": "Likely right ureteral stone. Noncontrast CT stone protocol to evaluate stone size, location and hydronephrosis. Ketorolac, ondansetron, IV fluids. UA shows large blood."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "Where is the pain?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Right here on my right side, in the back, and it shoots down into my groin."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "When did it start?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Woke me up around nine, so five hours?"
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Any blood in the urine?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "It looked pink the last time I went."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "You've had stones before?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "One, on the left, a few years ago. I passed it."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Nephrolithiasis",
+      "Gastroesophageal reflux disease"
+    ],
+    "medications": [
+      {
+        "name": "Omeprazole",
+        "sig": "20 mg PO daily",
+        "status": "active"
+      }
+    ],
+    "allergies": [],
+    "labs": [
+      {
+        "name": "WBC",
+        "value": "11.8",
+        "unit": "K/uL",
+        "ref_range": "4.0-11.0",
+        "flag": "H",
+        "resulted_at": "2026-12-15T02:30"
+      },
+      {
+        "name": "Creatinine",
+        "value": "1.1",
+        "unit": "mg/dL",
+        "ref_range": "0.7-1.3",
+        "flag": "",
+        "resulted_at": "2026-12-15T02:30"
+      },
+      {
+        "name": "eGFR",
+        "value": "84",
+        "unit": "mL/min/1.73m2",
+        "ref_range": ">60",
+        "flag": "",
+        "resulted_at": "2026-12-15T02:30"
+      },
+      {
+        "name": "UA blood",
+        "value": "Large",
+        "unit": "",
+        "ref_range": "Negative",
+        "flag": "A",
+        "resulted_at": "2026-12-15T02:40"
+      }
+    ],
+    "prior_imaging": [
+      {
+        "id": "PI-1",
+        "date": "2021-08-11",
+        "exam": "CT Abdomen and Pelvis without contrast",
+        "impression": "4 mm obstructing stone at the left ureterovesical junction with mild left hydroureteronephrosis. Two punctate nonobstructing right renal stones."
+      }
+    ],
+    "surgical_history": []
+  }
+}

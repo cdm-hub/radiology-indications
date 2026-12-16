@@ -1,0 +1,55 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Crampy abdominal pain and distension with bilious vomiting x2 days and no flatus x24h, prior open right hemicolectomy for colon cancer (2019), lactate 2.8; evaluate for small bowel obstruction, transition point, and ischemia.",
+    "problem_of_concern": "suspected small bowel obstruction",
+    "evaluate_for": [
+      "small bowel obstruction with transition point",
+      "bowel ischemia",
+      "recurrent tumor"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "crampy abdominal pain and distension",
+        "source": "note",
+        "quote": "2 days of crampy diffuse abdominal pain, progressive distension, and bilious vomiting"
+      },
+      {
+        "role": "duration",
+        "fact": "x2 days",
+        "source": "note",
+        "quote": "2 days of crampy diffuse abdominal pain"
+      },
+      {
+        "role": "modifier",
+        "fact": "no flatus x24h",
+        "source": "note",
+        "quote": "She has not passed gas or had a bowel movement in about 24 hours."
+      },
+      {
+        "role": "history",
+        "fact": "prior open right hemicolectomy for colon cancer (2019)",
+        "source": "chart",
+        "quote": "Right hemicolectomy (open) for colon cancer 2019"
+      },
+      {
+        "role": "lab",
+        "fact": "lactate 2.8",
+        "source": "chart",
+        "quote": "Lactate 2.8 mmol/L"
+      }
+    ],
+    "lateralizing_complaint": false,
+    "documented_side": "not_applicable",
+    "order_indication_fit": "nonspecific",
+    "order_fit_explanation": "Symptoms are listed, but the concern for obstruction and the surgical/cancer history are not.",
+    "relevant_prior_imaging_ids": [
+      "PI-1"
+    ],
+    "relevant_surgery_ids": [
+      "SX-1",
+      "SX-2"
+    ]
+  }
+}

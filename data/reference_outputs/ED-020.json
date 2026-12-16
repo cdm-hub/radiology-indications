@@ -1,0 +1,50 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Sudden thunderclap occipital headache, worst of life, onset 14:10 during exertion with meningismus and vomiting, family history of intracranial aneurysm; evaluate for subarachnoid hemorrhage.",
+    "problem_of_concern": "thunderclap headache",
+    "evaluate_for": [
+      "subarachnoid hemorrhage"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Sudden thunderclap occipital headache, worst of life",
+        "source": "note",
+        "quote": "She describes it as the worst headache of her life and different from her migraines."
+      },
+      {
+        "role": "duration",
+        "fact": "onset 14:10",
+        "source": "note",
+        "quote": "began at 14:10 while lifting weights at the gym"
+      },
+      {
+        "role": "exam",
+        "fact": "meningismus",
+        "source": "note",
+        "quote": "Meningismus with neck flexion."
+      },
+      {
+        "role": "modifier",
+        "fact": "vomiting",
+        "source": "note",
+        "quote": "Vomited twice."
+      },
+      {
+        "role": "history",
+        "fact": "family history of intracranial aneurysm",
+        "source": "chart",
+        "quote": "Family history of intracranial aneurysm (mother)"
+      }
+    ],
+    "lateralizing_complaint": false,
+    "documented_side": "not_applicable",
+    "order_indication_fit": "nonspecific",
+    "order_fit_explanation": "'Headache' omits the thunderclap onset that makes SAH the concern.",
+    "relevant_prior_imaging_ids": [
+      "PI-1"
+    ],
+    "relevant_surgery_ids": []
+  }
+}

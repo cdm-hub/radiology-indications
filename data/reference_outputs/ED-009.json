@@ -1,0 +1,43 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Colicky flank pain (side not documented) x3h with nausea and microscopic hematuria, no prior stones; evaluate for obstructing ureteral stone.",
+    "problem_of_concern": "renal colic",
+    "evaluate_for": [
+      "obstructing ureteral stone",
+      "hydronephrosis"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Colicky flank pain",
+        "source": "note",
+        "quote": "Pain comes in waves, 8/10, with nausea but no vomiting."
+      },
+      {
+        "role": "duration",
+        "fact": "x3h",
+        "source": "note",
+        "quote": "started suddenly about 3 hours ago"
+      },
+      {
+        "role": "modifier",
+        "fact": "microscopic hematuria",
+        "source": "note",
+        "quote": "Microscopic hematuria on UA."
+      },
+      {
+        "role": "history",
+        "fact": "no prior stones",
+        "source": "note",
+        "quote": "No prior kidney stones."
+      }
+    ],
+    "lateralizing_complaint": true,
+    "documented_side": "not_documented",
+    "order_indication_fit": "nonspecific",
+    "order_fit_explanation": "'Flank pain' fits but has no side; the note and transcript never state one.",
+    "relevant_prior_imaging_ids": [],
+    "relevant_surgery_ids": []
+  }
+}

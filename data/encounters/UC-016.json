@@ -1,0 +1,59 @@
+{
+  "encounter_id": "UC-016",
+  "setting": "Urgent Care",
+  "arrived_at": "2026-12-15T18:05",
+  "patient": {
+    "mrn": "SYN100016",
+    "age": 24,
+    "sex": "M"
+  },
+  "order": {
+    "order_id": "ORD-5516",
+    "exam": "XR Knee, 3 views",
+    "modality": "XR",
+    "laterality": "right",
+    "indication": "Knee pain",
+    "ordered_at": "2026-12-15T18:20",
+    "ordering_provider": "Synthetic UC Clinician E"
+  },
+  "scribe_note": {
+    "chief_complaint": "Left knee injury.",
+    "hpi": "24-year-old man twisted his left knee playing basketball about 3 hours ago when he landed from a rebound and pivoted. Felt a pop. Rapid swelling within an hour. Unable to bear weight since. No prior knee injuries.",
+    "exam": "Left knee: large effusion, tenderness at the lateral joint line and fibular head. Unable to take 4 steps. Lachman difficult to assess due to guarding. Right knee normal.",
+    "assessment_plan": "Acute left knee injury with hemarthrosis; Ottawa knee rule positive (fibular head tenderness, unable to bear weight). Radiographs of the left knee to evaluate for fracture, including Segond fracture. Likely ACL injury; knee immobilizer, crutches, ortho follow-up and MRI."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "Which knee?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Left. I came down and twisted and heard a pop."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Can you walk on it?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "No, I had to get carried off."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Asthma, mild intermittent"
+    ],
+    "medications": [
+      {
+        "name": "Albuterol",
+        "sig": "2 puffs q4h PRN",
+        "status": "active"
+      }
+    ],
+    "allergies": [],
+    "labs": [],
+    "prior_imaging": [],
+    "surgical_history": []
+  }
+}

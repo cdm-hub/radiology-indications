@@ -1,0 +1,101 @@
+{
+  "encounter_id": "ED-010",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T15:10",
+  "patient": {
+    "mrn": "SYN100010",
+    "age": 84,
+    "sex": "M"
+  },
+  "order": {
+    "order_id": "ORD-5510",
+    "exam": "CT Head without contrast",
+    "modality": "CT",
+    "laterality": null,
+    "indication": "Head trauma, minor (GCS 13-15)",
+    "ordered_at": "2026-12-15T15:18",
+    "ordering_provider": "Synthetic ED Physician C"
+  },
+  "scribe_note": {
+    "chief_complaint": "Fall with head strike.",
+    "hpi": "84-year-old man on warfarin for a mechanical aortic valve tripped on a rug at home about 2 hours ago and fell backwards, striking the back of his head on the floor. No loss of consciousness. He has a mild headache. No vomiting, no confusion, no new weakness. Able to get up on his own.",
+    "exam": "GCS 15. 3 cm occipital scalp hematoma without laceration. Pupils equal and reactive. No focal neurologic deficits. No midline cervical spine tenderness; NEXUS negative.",
+    "assessment_plan": "Ground-level fall with head strike on anticoagulation. CT head without contrast to exclude intracranial hemorrhage. INR supratherapeutic at 3.4. Cervical spine cleared clinically."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "Did you pass out at all?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "No, I remember the whole thing. Caught my foot on the rug and down I went, smacked the back of my head."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Mechanical aortic valve replacement",
+      "Hypertension",
+      "Benign prostatic hyperplasia"
+    ],
+    "medications": [
+      {
+        "name": "Warfarin",
+        "sig": "5 mg PO daily",
+        "status": "active"
+      },
+      {
+        "name": "Tamsulosin",
+        "sig": "0.4 mg PO daily",
+        "status": "active"
+      },
+      {
+        "name": "Lisinopril",
+        "sig": "20 mg PO daily",
+        "status": "active"
+      }
+    ],
+    "allergies": [],
+    "labs": [
+      {
+        "name": "INR",
+        "value": "3.4",
+        "unit": "",
+        "ref_range": "2.5-3.5 (goal)",
+        "flag": "H",
+        "resulted_at": "2026-12-15T15:25"
+      },
+      {
+        "name": "Creatinine",
+        "value": "1.2",
+        "unit": "mg/dL",
+        "ref_range": "0.7-1.3",
+        "flag": "",
+        "resulted_at": "2026-12-15T15:25"
+      },
+      {
+        "name": "eGFR",
+        "value": "58",
+        "unit": "mL/min/1.73m2",
+        "ref_range": ">60",
+        "flag": "L",
+        "resulted_at": "2026-12-15T15:25"
+      }
+    ],
+    "prior_imaging": [
+      {
+        "id": "PI-1",
+        "date": "2022-01-30",
+        "exam": "CT Head without contrast",
+        "impression": "No acute intracranial abnormality. Mild atrophy."
+      }
+    ],
+    "surgical_history": [
+      {
+        "id": "SX-1",
+        "procedure": "Mechanical aortic valve replacement",
+        "date": "2014"
+      }
+    ]
+  }
+}

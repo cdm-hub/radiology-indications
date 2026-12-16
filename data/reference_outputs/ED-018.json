@@ -1,0 +1,58 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Left lower quadrant pain x3 days with fever (38.2 C) and WBC 14.8, prior sigmoid diverticulitis (2024); evaluate for recurrent diverticulitis with abscess or perforation.",
+    "problem_of_concern": "left lower quadrant pain",
+    "evaluate_for": [
+      "recurrent sigmoid diverticulitis",
+      "abscess or perforation"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Left lower quadrant pain",
+        "source": "note",
+        "quote": "3 days of left lower quadrant pain, fevers, and loose stools"
+      },
+      {
+        "role": "side",
+        "fact": "left",
+        "source": "transcript",
+        "quote": "Lower left, same as last time but worse."
+      },
+      {
+        "role": "duration",
+        "fact": "x3 days",
+        "source": "note",
+        "quote": "3 days of left lower quadrant pain"
+      },
+      {
+        "role": "modifier",
+        "fact": "fever 38.2 C",
+        "source": "note",
+        "quote": "T 38.2 C"
+      },
+      {
+        "role": "lab",
+        "fact": "WBC 14.8",
+        "source": "chart",
+        "quote": "WBC 14.8 K/uL"
+      },
+      {
+        "role": "history",
+        "fact": "prior sigmoid diverticulitis (2024)",
+        "source": "chart",
+        "quote": "Sigmoid diverticulitis (2024)"
+      }
+    ],
+    "lateralizing_complaint": true,
+    "documented_side": "left",
+    "order_indication_fit": "nonspecific",
+    "order_fit_explanation": "'Abdominal pain' is generic; the note's concern is recurrent diverticulitis.",
+    "relevant_prior_imaging_ids": [
+      "PI-1",
+      "PI-2"
+    ],
+    "relevant_surgery_ids": []
+  }
+}

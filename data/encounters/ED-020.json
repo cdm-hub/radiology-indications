@@ -1,0 +1,106 @@
+{
+  "encounter_id": "ED-020",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T15:30",
+  "patient": {
+    "mrn": "SYN100020",
+    "age": 47,
+    "sex": "F"
+  },
+  "order": {
+    "order_id": "ORD-5520",
+    "exam": "CT Head without contrast",
+    "modality": "CT",
+    "laterality": null,
+    "indication": "Headache",
+    "ordered_at": "2026-12-15T15:42",
+    "ordering_provider": "Synthetic ED Physician C"
+  },
+  "scribe_note": {
+    "chief_complaint": "Worst headache of life.",
+    "hpi": "47-year-old woman with hypertension and a history of migraines presents with sudden severe occipital headache that began at 14:10 while lifting weights at the gym, reaching maximal intensity within one minute. She describes it as the worst headache of her life and different from her migraines. Vomited twice. Neck feels stiff. No trauma, no fever.",
+    "exam": "BP 176/102, HR 88, T 36.8 C. Alert, GCS 15. Meningismus with neck flexion. No focal neurologic deficit. Pupils equal and reactive.",
+    "assessment_plan": "Thunderclap headache, concern for subarachnoid hemorrhage. Noncontrast CT head within 6 hours of onset; if negative, CTA head and/or LP per discussion. Mother had a brain aneurysm."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "Is this like your usual migraines?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "No. Nothing like it. It was like being hit with a bat."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "What time did it start?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Ten after two. I was doing deadlifts."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Migraine without aura",
+      "Hypertension",
+      "Family history of intracranial aneurysm (mother)"
+    ],
+    "medications": [
+      {
+        "name": "Lisinopril",
+        "sig": "20 mg PO daily",
+        "status": "active"
+      },
+      {
+        "name": "Sumatriptan",
+        "sig": "50 mg PO PRN",
+        "status": "active"
+      }
+    ],
+    "allergies": [],
+    "labs": [
+      {
+        "name": "Creatinine",
+        "value": "0.8",
+        "unit": "mg/dL",
+        "ref_range": "0.5-1.0",
+        "flag": "",
+        "resulted_at": "2026-12-15T15:45"
+      },
+      {
+        "name": "eGFR",
+        "value": "89",
+        "unit": "mL/min/1.73m2",
+        "ref_range": ">60",
+        "flag": "",
+        "resulted_at": "2026-12-15T15:45"
+      },
+      {
+        "name": "hCG",
+        "value": "Negative",
+        "unit": "",
+        "ref_range": "Negative",
+        "flag": "",
+        "resulted_at": "2026-12-15T15:45"
+      },
+      {
+        "name": "INR",
+        "value": "1.0",
+        "unit": "",
+        "ref_range": "0.9-1.1",
+        "flag": "",
+        "resulted_at": "2026-12-15T15:45"
+      }
+    ],
+    "prior_imaging": [
+      {
+        "id": "PI-1",
+        "date": "2021-09-17",
+        "exam": "MRI Brain without contrast",
+        "impression": "No acute or chronic intracranial abnormality."
+      }
+    ],
+    "surgical_history": []
+  }
+}

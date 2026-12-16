@@ -1,0 +1,115 @@
+{
+  "encounter_id": "ED-018",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T14:20",
+  "patient": {
+    "mrn": "SYN100018",
+    "age": 61,
+    "sex": "F"
+  },
+  "order": {
+    "order_id": "ORD-5518",
+    "exam": "CT Abdomen and Pelvis with IV contrast",
+    "modality": "CT",
+    "laterality": null,
+    "indication": "Abdominal pain",
+    "ordered_at": "2026-12-15T15:00",
+    "ordering_provider": "Synthetic ED Physician B"
+  },
+  "scribe_note": {
+    "chief_complaint": "Left lower abdominal pain.",
+    "hpi": "61-year-old woman with a history of sigmoid diverticulitis in 2024 treated with antibiotics presents with 3 days of left lower quadrant pain, fevers, and loose stools. Pain is constant and worse than her prior episode. No rectal bleeding. She has a documented contrast allergy (hives) and was premedicated with prednisone and diphenhydramine per protocol.",
+    "exam": "T 38.2 C, HR 98. Focal left lower quadrant tenderness with localized guarding. No peritoneal signs.",
+    "assessment_plan": "Suspected recurrent sigmoid diverticulitis; evaluate for abscess or perforation. CT abdomen/pelvis with IV contrast after premedication."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "Where is it?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Lower left, same as last time but worse. Three days now."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Sigmoid diverticulitis (2024)",
+      "Hyperlipidemia"
+    ],
+    "medications": [
+      {
+        "name": "Rosuvastatin",
+        "sig": "10 mg PO daily",
+        "status": "active"
+      }
+    ],
+    "allergies": [
+      {
+        "substance": "Iodinated contrast media",
+        "reaction": "hives",
+        "severity": "moderate"
+      },
+      {
+        "substance": "Ciprofloxacin",
+        "reaction": "tendon pain",
+        "severity": "mild"
+      }
+    ],
+    "labs": [
+      {
+        "name": "WBC",
+        "value": "14.8",
+        "unit": "K/uL",
+        "ref_range": "4.0-11.0",
+        "flag": "H",
+        "resulted_at": "2026-12-15T14:40"
+      },
+      {
+        "name": "Lactate",
+        "value": "1.4",
+        "unit": "mmol/L",
+        "ref_range": "0.5-2.0",
+        "flag": "",
+        "resulted_at": "2026-12-15T14:40"
+      },
+      {
+        "name": "Creatinine",
+        "value": "0.9",
+        "unit": "mg/dL",
+        "ref_range": "0.5-1.0",
+        "flag": "",
+        "resulted_at": "2026-12-15T14:40"
+      },
+      {
+        "name": "eGFR",
+        "value": "72",
+        "unit": "mL/min/1.73m2",
+        "ref_range": ">60",
+        "flag": "",
+        "resulted_at": "2026-12-15T14:40"
+      }
+    ],
+    "prior_imaging": [
+      {
+        "id": "PI-1",
+        "date": "2024-05-09",
+        "exam": "CT Abdomen and Pelvis with IV contrast (premedicated)",
+        "impression": "Acute uncomplicated sigmoid diverticulitis. No abscess or free air."
+      },
+      {
+        "id": "PI-2",
+        "date": "2024-08-20",
+        "exam": "Colonoscopy report",
+        "impression": "Sigmoid diverticulosis. No mass."
+      }
+    ],
+    "surgical_history": [
+      {
+        "id": "SX-1",
+        "procedure": "Laparoscopic tubal ligation",
+        "date": "1996"
+      }
+    ]
+  }
+}

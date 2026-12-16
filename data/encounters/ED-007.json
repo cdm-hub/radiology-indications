@@ -1,0 +1,131 @@
+{
+  "encounter_id": "ED-007",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T19:30",
+  "patient": {
+    "mrn": "SYN100007",
+    "age": 68,
+    "sex": "F"
+  },
+  "order": {
+    "order_id": "ORD-5507",
+    "exam": "CT Abdomen and Pelvis with IV contrast",
+    "modality": "CT",
+    "laterality": null,
+    "indication": "Abdominal pain, nausea/vomiting",
+    "ordered_at": "2026-12-15T20:05",
+    "ordering_provider": "Synthetic ED Physician A"
+  },
+  "scribe_note": {
+    "chief_complaint": "Abdominal pain and vomiting.",
+    "hpi": "68-year-old woman with colon cancer treated with right hemicolectomy in 2019 and prior hysterectomy presents with 2 days of crampy diffuse abdominal pain, progressive distension, and bilious vomiting. She has not passed gas or had a bowel movement in about 24 hours. Surveillance CT in March showed no recurrence.",
+    "exam": "T 37.3 C, HR 108, BP 104/66. Dry mucous membranes. Abdomen distended and tympanic, diffusely tender without rebound. Well-healed midline laparotomy scar. High-pitched bowel sounds.",
+    "assessment_plan": "Suspected small bowel obstruction, likely adhesive given prior surgery; recurrent malignancy also a consideration. AKI likely prerenal. CT abdomen/pelvis with IV contrast after fluids, NG tube, surgery consult."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "When did you last pass gas?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Not since yesterday afternoon. Nothing's moving."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "What does the vomit look like?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Green. Lots of green."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Colon adenocarcinoma, stage IIA, s/p right hemicolectomy 2019",
+      "Hypertension",
+      "Osteoporosis"
+    ],
+    "medications": [
+      {
+        "name": "Hydrochlorothiazide",
+        "sig": "25 mg PO daily",
+        "status": "active"
+      },
+      {
+        "name": "Alendronate",
+        "sig": "70 mg PO weekly",
+        "status": "active"
+      }
+    ],
+    "allergies": [],
+    "labs": [
+      {
+        "name": "WBC",
+        "value": "12.6",
+        "unit": "K/uL",
+        "ref_range": "4.0-11.0",
+        "flag": "H",
+        "resulted_at": "2026-12-15T19:50"
+      },
+      {
+        "name": "Lactate",
+        "value": "2.8",
+        "unit": "mmol/L",
+        "ref_range": "0.5-2.0",
+        "flag": "H",
+        "resulted_at": "2026-12-15T19:50"
+      },
+      {
+        "name": "Creatinine",
+        "value": "1.5",
+        "unit": "mg/dL",
+        "ref_range": "0.6-1.1",
+        "flag": "H",
+        "resulted_at": "2026-12-15T19:50"
+      },
+      {
+        "name": "eGFR",
+        "value": "37",
+        "unit": "mL/min/1.73m2",
+        "ref_range": ">60",
+        "flag": "L",
+        "resulted_at": "2026-12-15T19:50"
+      },
+      {
+        "name": "Potassium",
+        "value": "3.2",
+        "unit": "mmol/L",
+        "ref_range": "3.5-5.1",
+        "flag": "L",
+        "resulted_at": "2026-12-15T19:50"
+      }
+    ],
+    "prior_imaging": [
+      {
+        "id": "PI-1",
+        "date": "2026-03-09",
+        "exam": "CT Chest, Abdomen and Pelvis with contrast",
+        "impression": "Postsurgical changes of right hemicolectomy with intact ileocolic anastomosis. No evidence of recurrent or metastatic disease."
+      },
+      {
+        "id": "PI-2",
+        "date": "2024-07-22",
+        "exam": "XR Lumbar spine",
+        "impression": "Mild multilevel degenerative disc disease."
+      }
+    ],
+    "surgical_history": [
+      {
+        "id": "SX-1",
+        "procedure": "Right hemicolectomy (open) for colon cancer",
+        "date": "2019"
+      },
+      {
+        "id": "SX-2",
+        "procedure": "Total abdominal hysterectomy",
+        "date": "2002"
+      }
+    ]
+  }
+}

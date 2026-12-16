@@ -1,0 +1,55 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Fall on outstretched left hand 2h ago with distal radius tenderness and anatomic snuffbox tenderness, osteopenia; evaluate for left distal radius or scaphoid fracture.",
+    "problem_of_concern": "left wrist injury (FOOSH)",
+    "evaluate_for": [
+      "distal radius fracture",
+      "scaphoid fracture"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Fall on outstretched left hand",
+        "source": "note",
+        "quote": "fell onto her outstretched left hand"
+      },
+      {
+        "role": "side",
+        "fact": "left",
+        "source": "transcript",
+        "quote": "I put my left hand out to catch myself on the ice."
+      },
+      {
+        "role": "duration",
+        "fact": "2h ago",
+        "source": "note",
+        "quote": "about 2 hours ago"
+      },
+      {
+        "role": "exam",
+        "fact": "distal radius tenderness",
+        "source": "note",
+        "quote": "swelling and tenderness over the distal radius dorsally"
+      },
+      {
+        "role": "exam",
+        "fact": "anatomic snuffbox tenderness",
+        "source": "note",
+        "quote": "Anatomic snuffbox tenderness."
+      },
+      {
+        "role": "history",
+        "fact": "osteopenia",
+        "source": "chart",
+        "quote": "Osteopenia"
+      }
+    ],
+    "lateralizing_complaint": true,
+    "documented_side": "left",
+    "order_indication_fit": "nonspecific",
+    "order_fit_explanation": "'Trauma' is correct but does not say FOOSH or that scaphoid fracture is the concern.",
+    "relevant_prior_imaging_ids": [],
+    "relevant_surgery_ids": []
+  }
+}

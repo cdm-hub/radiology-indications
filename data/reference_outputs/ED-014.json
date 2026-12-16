@@ -1,0 +1,58 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Low back pain x1 week with new urinary retention (bladder scan 650 mL), saddle anesthesia, and bilateral leg weakness (left worse), history of lung cancer; evaluate for cauda equina compression or epidural metastasis.",
+    "problem_of_concern": "suspected cauda equina syndrome",
+    "evaluate_for": [
+      "cauda equina compression",
+      "epidural metastasis"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Low back pain",
+        "source": "note",
+        "quote": "1 week of worsening low back pain"
+      },
+      {
+        "role": "duration",
+        "fact": "x1 week",
+        "source": "note",
+        "quote": "1 week of worsening low back pain"
+      },
+      {
+        "role": "modifier",
+        "fact": "new urinary retention (bladder scan 650 mL)",
+        "source": "note",
+        "quote": "Bladder scan 650 mL."
+      },
+      {
+        "role": "modifier",
+        "fact": "saddle anesthesia",
+        "source": "note",
+        "quote": "Decreased sensation to pinprick in the perineum and bilateral medial thighs."
+      },
+      {
+        "role": "modifier",
+        "fact": "bilateral leg weakness (left worse)",
+        "source": "note",
+        "quote": "Both legs feel weak, worse on the left."
+      },
+      {
+        "role": "history",
+        "fact": "history of lung cancer",
+        "source": "chart",
+        "quote": "Non-small cell lung cancer, RUL, stage IIB, s/p lobectomy and adjuvant chemotherapy 2025"
+      }
+    ],
+    "lateralizing_complaint": false,
+    "documented_side": "bilateral",
+    "order_indication_fit": "nonspecific",
+    "order_fit_explanation": "'Low back pain' omits red flags (retention, saddle anesthesia, cancer) that make this emergent.",
+    "relevant_prior_imaging_ids": [
+      "PI-1",
+      "PI-2"
+    ],
+    "relevant_surgery_ids": []
+  }
+}

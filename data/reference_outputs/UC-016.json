@@ -1,0 +1,49 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Twisting injury of the left knee 3h ago with a pop, rapid effusion, fibular head tenderness, and inability to bear weight; evaluate for left knee fracture including Segond fracture.",
+    "problem_of_concern": "acute left knee injury",
+    "evaluate_for": [
+      "fracture (including Segond / tibial plateau)",
+      "effusion / lipohemarthrosis"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Twisting injury of the left knee with a pop",
+        "source": "note",
+        "quote": "twisted his left knee playing basketball about 3 hours ago"
+      },
+      {
+        "role": "side",
+        "fact": "left",
+        "source": "transcript",
+        "quote": "Left. I came down and twisted and heard a pop."
+      },
+      {
+        "role": "duration",
+        "fact": "3h ago",
+        "source": "note",
+        "quote": "about 3 hours ago"
+      },
+      {
+        "role": "exam",
+        "fact": "rapid effusion, fibular head tenderness",
+        "source": "note",
+        "quote": "large effusion, tenderness at the lateral joint line and fibular head"
+      },
+      {
+        "role": "modifier",
+        "fact": "inability to bear weight",
+        "source": "note",
+        "quote": "Unable to bear weight since."
+      }
+    ],
+    "lateralizing_complaint": true,
+    "documented_side": "left",
+    "order_indication_fit": "nonspecific",
+    "order_fit_explanation": "'Knee pain' is generic, and the order is for the RIGHT knee while the injury is LEFT.",
+    "relevant_prior_imaging_ids": [],
+    "relevant_surgery_ids": []
+  }
+}

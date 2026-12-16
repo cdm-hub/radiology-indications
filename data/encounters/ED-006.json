@@ -1,0 +1,129 @@
+{
+  "encounter_id": "ED-006",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T08:48",
+  "patient": {
+    "mrn": "SYN100006",
+    "age": 71,
+    "sex": "M"
+  },
+  "order": {
+    "order_id": "ORD-5506",
+    "exam": "CTA Head and Neck with CT Head without contrast",
+    "modality": "CT",
+    "laterality": null,
+    "indication": "Stroke alert / code stroke",
+    "ordered_at": "2026-12-15T08:50",
+    "ordering_provider": "Synthetic ED Physician C"
+  },
+  "scribe_note": {
+    "chief_complaint": "Left-sided weakness, code stroke.",
+    "hpi": "71-year-old man with hypertension, diabetes and prior TIA on aspirin and clopidogrel, brought by EMS. Wife found him at breakfast with slurred speech and a left facial droop; he was last known well at 07:40 when she spoke to him normally. He is unable to lift his left arm. No headache, no seizure activity, no trauma. Not on anticoagulation.",
+    "exam": "BP 186/98, HR 84 regular, glucose 142. Left lower facial droop, left arm drift to bed within 5 seconds, left leg drifts but does not hit bed, moderate dysarthria, left-sided neglect to double simultaneous stimulation. Gaze deviated to the right. NIHSS 9.",
+    "assessment_plan": "Acute ischemic stroke, right MCA territory suspected; within tPA window. Code stroke: noncontrast CT head and CTA head and neck to exclude hemorrhage and evaluate for large vessel occlusion; neurology at bedside."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "When was he last normal?"
+    },
+    {
+      "speaker": "Family",
+      "text": "Seven-forty. I talked to him, he was fine, then I came back from the shower and his face was drooping."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Is he on any blood thinners?"
+    },
+    {
+      "speaker": "Family",
+      "text": "Just the aspirin and the Plavix."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Hypertension",
+      "Type 2 diabetes mellitus",
+      "Transient ischemic attack (2025)",
+      "Hyperlipidemia"
+    ],
+    "medications": [
+      {
+        "name": "Aspirin",
+        "sig": "81 mg PO daily",
+        "status": "active"
+      },
+      {
+        "name": "Clopidogrel",
+        "sig": "75 mg PO daily",
+        "status": "active"
+      },
+      {
+        "name": "Metformin",
+        "sig": "1000 mg PO BID",
+        "status": "active"
+      },
+      {
+        "name": "Losartan",
+        "sig": "50 mg PO daily",
+        "status": "active"
+      }
+    ],
+    "allergies": [],
+    "labs": [
+      {
+        "name": "Creatinine",
+        "value": "1.0",
+        "unit": "mg/dL",
+        "ref_range": "0.7-1.3",
+        "flag": "",
+        "resulted_at": "2026-12-15T08:58"
+      },
+      {
+        "name": "eGFR",
+        "value": "79",
+        "unit": "mL/min/1.73m2",
+        "ref_range": ">60",
+        "flag": "",
+        "resulted_at": "2026-12-15T08:58"
+      },
+      {
+        "name": "INR",
+        "value": "1.0",
+        "unit": "",
+        "ref_range": "0.9-1.1",
+        "flag": "",
+        "resulted_at": "2026-12-15T08:58"
+      },
+      {
+        "name": "Glucose",
+        "value": "142",
+        "unit": "mg/dL",
+        "ref_range": "70-99",
+        "flag": "H",
+        "resulted_at": "2026-12-15T08:50"
+      }
+    ],
+    "prior_imaging": [
+      {
+        "id": "PI-1",
+        "date": "2025-03-14",
+        "exam": "MRI Brain without contrast",
+        "impression": "No acute infarct. Scattered chronic small vessel ischemic changes."
+      },
+      {
+        "id": "PI-2",
+        "date": "2025-03-14",
+        "exam": "CTA Head and Neck",
+        "impression": "40% stenosis of the proximal right internal carotid artery. No intracranial large vessel occlusion."
+      }
+    ],
+    "surgical_history": [
+      {
+        "id": "SX-1",
+        "procedure": "Inguinal hernia repair, left",
+        "date": "2015"
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Sudden severe right testicular pain x3h (woke at 05:00) with vomiting, high-riding right testis, and absent cremasteric reflex; evaluate for right testicular torsion.",
+    "problem_of_concern": "acute right scrotal pain",
+    "evaluate_for": [
+      "right testicular torsion"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Sudden severe right testicular pain",
+        "source": "note",
+        "quote": "sudden severe right testicular pain"
+      },
+      {
+        "role": "side",
+        "fact": "right",
+        "source": "transcript",
+        "quote": "The right one. It woke me up at like five."
+      },
+      {
+        "role": "duration",
+        "fact": "x3h",
+        "source": "note",
+        "quote": "about 3 hours ago"
+      },
+      {
+        "role": "modifier",
+        "fact": "vomiting",
+        "source": "note",
+        "quote": "with nausea and two episodes of vomiting"
+      },
+      {
+        "role": "exam",
+        "fact": "high-riding right testis, absent cremasteric reflex",
+        "source": "note",
+        "quote": "Absent right cremasteric reflex."
+      }
+    ],
+    "lateralizing_complaint": true,
+    "documented_side": "right",
+    "order_indication_fit": "nonspecific",
+    "order_fit_explanation": "'Scrotal pain' has no side and does not convey that torsion is the concern.",
+    "relevant_prior_imaging_ids": [],
+    "relevant_surgery_ids": []
+  }
+}
