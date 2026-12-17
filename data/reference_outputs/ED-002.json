@@ -1,0 +1,57 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Right flank pain radiating to the right groin x5h with gross hematuria and vomiting, prior left ureteral stone (2021); evaluate for obstructing right ureteral stone and hydronephrosis.",
+    "problem_of_concern": "right renal colic",
+    "evaluate_for": [
+      "obstructing right ureteral stone",
+      "hydronephrosis"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Right flank pain radiating to the right groin",
+        "source": "note",
+        "quote": "sudden right flank pain that began about 5 hours ago"
+      },
+      {
+        "role": "side",
+        "fact": "right",
+        "source": "transcript",
+        "quote": "Right here on my right side, in the back, and it shoots down into my groin."
+      },
+      {
+        "role": "duration",
+        "fact": "x5h",
+        "source": "note",
+        "quote": "began about 5 hours ago"
+      },
+      {
+        "role": "modifier",
+        "fact": "gross hematuria",
+        "source": "note",
+        "quote": "He noticed pink urine about an hour ago."
+      },
+      {
+        "role": "modifier",
+        "fact": "vomiting",
+        "source": "note",
+        "quote": "He has vomited three times."
+      },
+      {
+        "role": "history",
+        "fact": "prior left ureteral stone (2021)",
+        "source": "chart",
+        "quote": "4 mm obstructing stone at the left ureterovesical junction"
+      }
+    ],
+    "lateralizing_complaint": true,
+    "documented_side": "right",
+    "order_indication_fit": "nonspecific",
+    "order_fit_explanation": "'Abdominal pain' is generic; the note describes right renal colic.",
+    "relevant_prior_imaging_ids": [
+      "PI-1"
+    ],
+    "relevant_surgery_ids": []
+  }
+}

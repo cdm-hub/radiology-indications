@@ -1,0 +1,46 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Abrupt tearing chest pain radiating to the interscapular back x1h with right-left arm BP differential (182 vs 148 systolic) and known 4.6 cm ascending aorta; evaluate for acute aortic dissection.",
+    "problem_of_concern": "suspected acute aortic syndrome",
+    "evaluate_for": [
+      "acute aortic dissection",
+      "intramural hematoma"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Abrupt tearing chest pain radiating to the interscapular back",
+        "source": "note",
+        "quote": "abrupt-onset severe tearing chest pain that radiates to his back between the shoulder blades"
+      },
+      {
+        "role": "duration",
+        "fact": "x1h",
+        "source": "note",
+        "quote": "starting about 1 hour ago while lifting boxes"
+      },
+      {
+        "role": "exam",
+        "fact": "right-left arm BP differential",
+        "source": "note",
+        "quote": "BP right arm 182/100, left arm 148/86."
+      },
+      {
+        "role": "history",
+        "fact": "known 4.6 cm ascending aorta",
+        "source": "chart",
+        "quote": "Ascending aorta 4.6 cm."
+      }
+    ],
+    "lateralizing_complaint": false,
+    "documented_side": "not_applicable",
+    "order_indication_fit": "differs",
+    "order_fit_explanation": "Order is for PE (and PE protocol), but the note's concern is aortic dissection, which needs an aortic protocol.",
+    "relevant_prior_imaging_ids": [
+      "PI-2",
+      "PI-1"
+    ],
+    "relevant_surgery_ids": []
+  }
+}

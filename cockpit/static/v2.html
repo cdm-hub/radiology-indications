@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Indications · v2</title>
+<style>
+:root{
+  --bg:#0a0c0f; --panel:#11151a; --line:#1f262f; --text:#d9dee6; --dim:#7b8592; --faint:#4a525d;
+  --orange:#ff9f2e; --red:#ff4f4f; --yellow:#f3d23c; --blue:#4cc3ff; --green:#3ddc84;
+  --mono: ui-monospace, "SF Mono", Menlo, monospace;
+}
+*{box-sizing:border-box} html,body{margin:0;height:100%;background:var(--bg);color:var(--text);
+  font:14px/1.4 -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif; -webkit-font-smoothing:antialiased}
+.app{display:grid;grid-template-columns:250px 1fr 400px;height:100vh}
+/* rail */
+.rail{border-right:1px solid var(--line);overflow-y:auto;background:#0c0f13}
+.rail h1{font:600 10px/1 var(--mono);letter-spacing:.14em;color:var(--faint);margin:0;padding:14px 12px 8px;display:flex;justify-content:space-between}
+.row{display:grid;grid-template-columns:6px 38px 1fr;gap:0 8px;padding:6px 10px 6px 0;cursor:pointer;border-bottom:1px solid #12161c}
+.row .st{grid-row:1/3;display:flex;gap:1px} .row .st i{flex:1}
+.row .t{font:11.5px var(--mono);color:var(--dim)}
+.row .ex{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .pt{grid-column:2;font:10.5px var(--mono);color:var(--faint)}
+.row .pr{font-size:11.5px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row.sel{background:#18202b} .row.sel .ex{color:#fff} .row.sel .pr{color:#aab4c2}
+.row:hover{background:#141a22}
+/* center */
+.center{display:flex;flex-direction:column;overflow:hidden;padding:18px 22px 0;min-width:0}
+.hdr{display:flex;align-items:center;gap:12px}
+.exam{font-size:21px;font-weight:650;letter-spacing:-.01em}
+.tag{font:600 10.5px/1 var(--mono);letter-spacing:.08em;padding:5px 7px;border-radius:3px;border:1px solid var(--line);color:var(--dim);white-space:nowrap}
+.tag.on{color:#cfe8ff;border-color:#2b4c6b;background:#10202f}
+.meta{font:12px var(--mono);color:var(--dim);margin-top:4px}
+.ann{display:grid;grid-template-columns:124px repeat(4,1fr);gap:6px;margin-top:14px;height:44px}
+.gauge{display:flex;gap:4px}
+.gauge div{flex:1;border:1px solid var(--line);border-radius:4px;text-align:center;padding-top:5px}
+.gauge small{display:block;font:600 8.5px/1 var(--mono);letter-spacing:.12em;color:var(--dim);margin-bottom:4px}
+.gauge b{font:700 18px/1 var(--mono)}
+.gauge.bad div{border-color:var(--red);color:var(--red)} .gauge.bad small{color:var(--red)}
+.an{border:1px solid #171c23;border-radius:4px;display:flex;align-items:center;justify-content:center;
+  font:700 10.5px/1.1 var(--mono);letter-spacing:.1em;color:#262d36;text-align:center;padding:0 6px}
+.an.orange{color:#1a0f00;background:var(--orange);border-color:var(--orange)}
+.an.red{color:#fff;background:var(--red);border-color:var(--red)}
+.an.yellow{color:#1a1600;background:var(--yellow);border-color:var(--yellow)}
+.an.blue{color:var(--blue);border-color:var(--blue)}
+.ind{margin-top:12px;padding:18px 20px;background:var(--panel);border:1px solid var(--line);border-radius:6px}
+.sent{font-size:25px;line-height:1.36;font-weight:450;color:#eef2f7}
+.evk{color:var(--dim);font-weight:400}
+.evt{color:#fff;font-weight:650}
+.side{text-decoration:underline;text-decoration-color:var(--blue);text-underline-offset:4px;text-decoration-thickness:2px}
+.side.bad{text-decoration-color:var(--red);color:#ffd0d0}
+.ord{margin-top:12px;font-size:13px;color:var(--dim)} .ord s{color:#b07a7a} .ord .why{color:#e0b36e}
+.ord div+div{margin-top:3px}
+.ev{flex:1;overflow-y:auto;margin-top:14px;padding-bottom:30px}
+.tabs{display:flex;gap:2px;margin-bottom:8px;border-bottom:1px solid var(--line)}
+.tabs button{all:unset;cursor:pointer;font:600 10.5px var(--mono);letter-spacing:.08em;color:var(--dim);padding:6px 10px;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button.on{color:#fff;border-bottom-color:var(--blue)}
+.tabs kbd{font:10px var(--mono);color:var(--faint);margin-left:5px}
+.fact{display:grid;grid-template-columns:16px 76px 1fr;gap:8px;font-size:13px;padding:3px 0}
+.fact .ok{color:var(--green)} .fact .no{color:var(--red)}
+.fact .role{font:10.5px var(--mono);color:var(--faint);text-transform:uppercase;padding-top:2px}
+.fact q{color:var(--dim);quotes:"“" "”"} .fact .src{font:10px var(--mono);color:var(--faint);margin-left:6px}
+.txt p{margin:0 0 8px;font-size:13.5px;max-width:100ch} .txt b{color:var(--dim);font:600 11px var(--mono);margin-right:6px}
+/* right strip */
+.strip{border-left:1px solid var(--line);background:#0c0f13;display:grid;grid-template-rows:auto 200px repeat(7,1fr);overflow:hidden}
+.strip h2{font:600 10px/1 var(--mono);letter-spacing:.14em;color:var(--faint);margin:0;padding:14px 14px 8px}
+.ins{border-top:1px solid #161b22;padding:9px 14px 8px 14px;display:grid;grid-template-columns:96px 1fr;gap:10px;position:relative;overflow:hidden}
+.ins .k{font:600 10px/1.3 var(--mono);letter-spacing:.08em;color:var(--dim);text-transform:uppercase;padding-top:2px}
+.ins .val{font-size:13px;line-height:1.35;min-width:0}
+.ins.alert{background:#17120a} .ins.alert::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--orange)}
+.ins.alert .k{color:var(--orange)}
+.ins.muted .val, .ins.muted .k{opacity:.45}
+.ins.empty .val{color:var(--faint)}
+.ins .nt{font:10px var(--mono);color:var(--faint);margin-top:3px}
+.ins.alert .nt{color:var(--orange)}
+.rd{display:flex;align-items:baseline;gap:5px}
+.rd .n{font:10.5px var(--mono);color:var(--dim);width:42px}
+.rd .v{font:600 17px/1.15 var(--mono)} .rd .u{font-size:10.5px;color:var(--dim)} .rd .f{font:700 10.5px var(--mono);color:var(--orange)}
+.rd .r{font:10px var(--mono);color:var(--faint);margin-left:auto}
+.pi + .pi{margin-top:6px}
+.pi b{display:block;font:500 10.5px var(--mono);color:var(--dim)}
+.pi span{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;font-size:12.5px}
+.keys{position:fixed;left:262px;bottom:8px;font:10px var(--mono);color:var(--faint)}
+.mode{cursor:pointer} .mode b{color:var(--blue)}
+.empty-main{padding:40px 0;color:var(--dim)}
+button.go{all:unset;cursor:pointer;border:1px solid var(--blue);color:var(--blue);padding:6px 12px;border-radius:4px;font:600 12px var(--mono)}
+</style>
+</head>
+<body>
+<div class="app">
+  <nav class="rail" id="rail"></nav>
+  <main class="center" id="main"></main>
+  <aside class="strip" id="strip"></aside>
+</div>
+<div class="keys">↑↓ study · 1 sources · 2 note · 3 transcript · L live/demo</div>
+<script src="common.js"></script>
+<script>
+State.tab = "src";
+const SHORT = ["Prior imaging", "Anticoag / antiplt", "Cr / eGFR", "WBC / lactate", "Pregnancy", "Cancer", "Surgery", "Contrast allergy"];
+
+function renderRail() {
+  const r = document.getElementById("rail");
+  r.innerHTML = `<h1><span>WORKLIST ${State.studies.length}</span><span class="mode" onclick="toggleMode()">${State.mode === "live" ? "<b>LIVE</b>" : "DEMO"}</span></h1>` +
+    State.studies.map((s, i) => {
+      const o = s.encounter.order, p = s.encounter.patient;
+      const fl = flagsOf(s).sort((a, b) => SEVERITY[b.kind] - SEVERITY[a.kind]);
+      const st = fl.map(f => `<i style="background:var(--${FLAG_COLOR[f.kind]})"></i>`).join("");
+      const prob = s.view ? s.view.output.problem_of_concern : o.indication;
+      return `<div class="row${i === State.idx ? " sel" : ""}" data-i="${i}">
+        <span class="st">${st}</span><span class="t">${hhmm(o.ordered_at)}</span><span class="ex">${esc(shortExam(o))}</span>
+        <span class="pt">${p.age}${p.sex}</span><span class="pr">${esc(prob)}</span></div>`;
+    }).join("");
+  r.querySelectorAll(".row").forEach(el => el.onclick = () => { State.idx = +el.dataset.i; render(); });
+  r.querySelector(".sel")?.scrollIntoView({block: "nearest"});
+}
+
+function insHTML(c, i) {
+  const cls = ["ins", c.alert ? "alert" : "", c.muted ? "muted" : "", c.empty ? "empty" : ""].join(" ");
+  let body;
+  if (i === 0 && !c.empty) {
+    body = c.lines.map(l => { const k = l.indexOf(": "); const [d, ex] = l.slice(0, k).split(" · ");
+      return `<div class="pi"><b>${esc(d)} · ${esc(ex)}</b><span>${esc(l.slice(k + 2))}</span></div>`; }).join("");
+  } else if (c.readings.length) {
+    const other = c.lines.filter(l => !c.readings.some(r => l.startsWith(r.name + " "))).map(l => `<div>${esc(l.replace(/^(Anticoagulant|Antiplatelet): /, ""))}</div>`).join("");
+    body = other + c.readings.map(r => `<div class="rd"><span class="n">${esc(r.name === "Creatinine" ? "Cr" : r.name)}</span><span class="v">${esc(r.value)}</span><span class="u">${esc(r.unit.replace("mL/min/1.73m2", ""))}</span><span class="f">${esc(r.flag)}</span><span class="r">${esc(r.ref)}</span></div>`).join("");
+  } else {
+    body = c.lines.map(l => `<div>${esc(l.replace(/^(Anticoagulant|Antiplatelet): /, ""))}</div>`).join("");
+  }
+  return `<div class="${cls}" title="${esc(c.lines.join("\n"))}"><div class="k">${SHORT[i]}</div><div class="val">${body}${c.note ? `<div class="nt">${esc(c.note)}</div>` : ""}</div></div>`;
+}
+
+function evidenceHTML(s) {
+  const e = s.encounter, v = s.view;
+  const tab = (t, n, k) => `<button class="${State.tab === t ? "on" : ""}" data-t="${t}">${n}<kbd>${k}</kbd></button>`;
+  let body = "";
+  if (State.tab === "src") body = v.facts.map(f => `<div class="fact"><span class="${f.verified ? "ok" : "no"}">${f.verified ? "✓" : "✗"}</span><span class="role">${esc(f.role)}</span><span>${esc(f.fact)} <q>${esc(f.quote)}</q><span class="src">${esc(f.source)}</span></span></div>`).join("");
+  else if (State.tab === "note") { const n = e.scribe_note; body = `<div class="txt"><p><b>CC</b>${esc(n.chief_complaint)}</p><p><b>HPI</b>${esc(n.hpi)}</p><p><b>EXAM</b>${esc(n.exam)}</p><p><b>A/P</b>${esc(n.assessment_plan)}</p></div>`; }
+  else body = `<div class="txt">${e.transcript.map(t => `<p><b>${esc(t.speaker.toUpperCase())}</b>${esc(t.text)}</p>`).join("")}</div>`;
+  return `<div class="ev"><div class="tabs">${tab("src", "SOURCES", 1)}${tab("note", "NOTE", 2)}${tab("tx", "TRANSCRIPT", 3)}</div>${body}</div>`;
+}
+
+function renderMain() {
+  const s = State.studies[State.idx], m = document.getElementById("main"), strip = document.getElementById("strip");
+  const e = s.encounter, o = e.order, p = e.patient, v = s.view;
+  const head = `<div class="hdr"><span class="exam">${esc(o.exam)}</span>${v ? `<span class="tag${v.contrast ? " on" : ""}">${contrastLabel(v.contrast)}</span>` : ""}</div>
+    <div class="meta">${p.age} ${p.sex} · ${e.setting === "ED" ? "ED" : "Urgent care"} · ordered ${hhmm(o.ordered_at)} · ${esc(p.mrn)}</div>`;
+  if (!v) {
+    m.innerHTML = head + `<div class="empty-main">No live indication yet. <button class="go" onclick="gen()">Generate (G)</button></div>`;
+    strip.innerHTML = ""; return;
+  }
+  const k = flagKinds(s), byKind = Object.fromEntries(v.flags.map(f => [f.kind, f]));
+  const ann = `<div class="ann"><div class="gauge${k.has("side_mismatch") ? " bad" : ""}"><div><small>ORDER</small><b>${sideOf(o)}</b></div><div><small>NOTE</small><b>${noteSide(v)}</b></div></div>` +
+    FLAG_ORDER.map(f => `<div class="an ${k.has(f) ? FLAG_COLOR[f] : ""}" title="${esc(byKind[f]?.detail || "")}">${FLAG_NAME[f]}</div>`).join("") + `</div>`;
+  const differs = k.has("differs_from_order");
+  const extra = v.flags.filter(f => f.kind === "side_mismatch" || f.kind === "side_missing").map(f => `<div class="why">${esc(f.detail)}</div>`).join("");
+  const ord = `<div class="ord"><div>Ordered as: ${differs ? `<s>${esc(o.indication)}</s> <span class="why">${esc(v.output.order_fit_explanation)}</span>` : esc(o.indication)}</div>${extra}</div>`;
+  m.innerHTML = head + ann + `<div class="ind"><div class="sent">${sentenceHTML(s)}</div>${ord}</div>` + evidenceHTML(s);
+  m.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { State.tab = b.dataset.t; renderMain(); });
+  strip.innerHTML = `<h2>CONTEXT</h2>` + v.context.map(insHTML).join("");
+}
+
+function render() { renderRail(); renderMain(); syncHash(); }
+async function toggleMode() { await load(State.mode === "live" ? "demo" : "live"); render(); }
+async function gen() { try { await generate(State.studies[State.idx].id); } catch (err) { alert(err.message); } render(); }
+const move = d => { State.idx = Math.max(0, Math.min(State.studies.length - 1, State.idx + d)); render(); };
+bindKeys({ArrowDown: () => move(1), ArrowUp: () => move(-1), j: () => move(1), k: () => move(-1),
+  "1": () => { State.tab = "src"; renderMain(); }, "2": () => { State.tab = "note"; renderMain(); }, "3": () => { State.tab = "tx"; renderMain(); },
+  l: toggleMode, L: toggleMode, g: () => State.mode === "live" && gen()});
+load("demo").then(() => { pickFromHash(); render(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Acute confusion x2 days with fever (38.4 C) and dysuria, no reported fall or head strike, on apixaban; evaluate for intracranial hemorrhage or other acute intracranial process.",
+    "problem_of_concern": "acute confusion (delirium)",
+    "evaluate_for": [
+      "intracranial hemorrhage",
+      "other acute intracranial process"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Acute confusion",
+        "source": "note",
+        "quote": "increasing confusion over the past 2 days"
+      },
+      {
+        "role": "duration",
+        "fact": "x2 days",
+        "source": "transcript",
+        "quote": "The last two days she's been really confused"
+      },
+      {
+        "role": "modifier",
+        "fact": "fever 38.4 C",
+        "source": "note",
+        "quote": "T 38.4 C"
+      },
+      {
+        "role": "modifier",
+        "fact": "dysuria",
+        "source": "note",
+        "quote": "She has had burning with urination and urinary frequency for about 4 days"
+      },
+      {
+        "role": "history",
+        "fact": "no reported fall or head strike",
+        "source": "note",
+        "quote": "No reported fall and no known head strike"
+      },
+      {
+        "role": "modifier",
+        "fact": "on apixaban",
+        "source": "chart",
+        "quote": "Apixaban 5 mg PO BID"
+      }
+    ],
+    "lateralizing_complaint": false,
+    "documented_side": "not_applicable",
+    "order_indication_fit": "differs",
+    "order_fit_explanation": "The note describes delirium with suspected UTI and no fall or head strike, not trauma.",
+    "relevant_prior_imaging_ids": [
+      "PI-1"
+    ],
+    "relevant_surgery_ids": []
+  }
+}

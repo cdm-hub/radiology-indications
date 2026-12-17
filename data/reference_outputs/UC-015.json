@@ -1,0 +1,58 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Productive cough with rusty sputum and fever (38.9 C) x4 days with right basilar crackles and SpO2 92%, COPD, 40 pack-year smoker; evaluate for right lower lobe pneumonia.",
+    "problem_of_concern": "cough and fever",
+    "evaluate_for": [
+      "right lower lobe pneumonia",
+      "parapneumonic effusion"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Productive cough with rusty sputum and fever",
+        "source": "note",
+        "quote": "4 days of cough productive of rusty sputum, fevers to 102 F"
+      },
+      {
+        "role": "duration",
+        "fact": "x4 days",
+        "source": "note",
+        "quote": "4 days of cough productive of rusty sputum"
+      },
+      {
+        "role": "modifier",
+        "fact": "fever 38.9 C",
+        "source": "note",
+        "quote": "T 38.9 C"
+      },
+      {
+        "role": "exam",
+        "fact": "right basilar crackles",
+        "source": "note",
+        "quote": "Crackles and bronchial breath sounds at the right base."
+      },
+      {
+        "role": "modifier",
+        "fact": "SpO2 92%",
+        "source": "note",
+        "quote": "SpO2 92% RA"
+      },
+      {
+        "role": "history",
+        "fact": "COPD, 40 pack-year smoker",
+        "source": "chart",
+        "quote": "Former tobacco use (40 pack-years)"
+      }
+    ],
+    "lateralizing_complaint": true,
+    "documented_side": "right",
+    "order_indication_fit": "nonspecific",
+    "order_fit_explanation": "'Cough' is generic; the note localizes a right lower lobe pneumonia.",
+    "relevant_prior_imaging_ids": [
+      "PI-2",
+      "PI-1"
+    ],
+    "relevant_surgery_ids": []
+  }
+}

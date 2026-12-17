@@ -1,0 +1,52 @@
+{
+  "encounter_id": "ED-017",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T08:05",
+  "patient": {
+    "mrn": "SYN100017",
+    "age": 15,
+    "sex": "M"
+  },
+  "order": {
+    "order_id": "ORD-5517",
+    "exam": "US Scrotum with Doppler",
+    "modality": "US",
+    "laterality": null,
+    "indication": "Scrotal pain",
+    "ordered_at": "2026-12-15T08:12",
+    "ordering_provider": "Synthetic ED Physician C"
+  },
+  "scribe_note": {
+    "chief_complaint": "Right testicular pain.",
+    "hpi": "15-year-old boy woke at 05:00 with sudden severe right testicular pain, about 3 hours ago, with nausea and two episodes of vomiting. No trauma. No dysuria or discharge. Not sexually active per patient interviewed alone.",
+    "exam": "Right testis is high-riding with a horizontal lie, diffusely tender and swollen. Absent right cremasteric reflex. Left testis normal.",
+    "assessment_plan": "Highly concerning for right testicular torsion (TWIST score 7). Stat scrotal ultrasound with Doppler; urology paged in parallel, do not delay surgery for imaging."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "Which side hurts?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "The right one. It woke me up at like five."
+    }
+  ],
+  "chart": {
+    "problem_list": [],
+    "medications": [],
+    "allergies": [],
+    "labs": [
+      {
+        "name": "UA leukocyte esterase",
+        "value": "Negative",
+        "unit": "",
+        "ref_range": "Negative",
+        "flag": "",
+        "resulted_at": "2026-12-15T08:15"
+      }
+    ],
+    "prior_imaging": [],
+    "surgical_history": []
+  }
+}

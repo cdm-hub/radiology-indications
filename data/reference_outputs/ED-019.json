@@ -1,0 +1,63 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Left lower quadrant pain since yesterday and vaginal bleeding at ~7 weeks by LMP, quantitative hCG 3,200, no prior ultrasound confirming intrauterine pregnancy; evaluate for ectopic pregnancy.",
+    "problem_of_concern": "pain and bleeding in early pregnancy",
+    "evaluate_for": [
+      "ectopic pregnancy",
+      "intrauterine pregnancy location and viability"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Left lower quadrant pain",
+        "source": "note",
+        "quote": "left lower abdominal pain since yesterday"
+      },
+      {
+        "role": "side",
+        "fact": "left",
+        "source": "transcript",
+        "quote": "On the left, low."
+      },
+      {
+        "role": "duration",
+        "fact": "since yesterday",
+        "source": "note",
+        "quote": "left lower abdominal pain since yesterday"
+      },
+      {
+        "role": "modifier",
+        "fact": "vaginal bleeding",
+        "source": "note",
+        "quote": "light vaginal bleeding since this evening"
+      },
+      {
+        "role": "history",
+        "fact": "~7 weeks by LMP",
+        "source": "note",
+        "quote": "LMP about 7 weeks ago."
+      },
+      {
+        "role": "lab",
+        "fact": "quantitative hCG 3,200",
+        "source": "note",
+        "quote": "Quantitative hCG 3,200, above discriminatory zone."
+      },
+      {
+        "role": "history",
+        "fact": "no prior ultrasound",
+        "source": "note",
+        "quote": "No prior ultrasound this pregnancy."
+      }
+    ],
+    "lateralizing_complaint": true,
+    "documented_side": "left",
+    "order_indication_fit": "differs",
+    "order_fit_explanation": "Order reads as routine first-trimester dating; the note's concern is ectopic pregnancy.",
+    "relevant_prior_imaging_ids": [],
+    "relevant_surgery_ids": [
+      "SX-1"
+    ]
+  }
+}

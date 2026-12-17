@@ -1,0 +1,90 @@
+{
+  "encounter_id": "ED-019",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T03:15",
+  "patient": {
+    "mrn": "SYN100019",
+    "age": 31,
+    "sex": "F"
+  },
+  "order": {
+    "order_id": "ORD-5519",
+    "exam": "US OB < 14 weeks, Transabdominal and Transvaginal",
+    "modality": "US",
+    "laterality": null,
+    "indication": "Pregnancy, first trimester",
+    "ordered_at": "2026-12-15T03:40",
+    "ordering_provider": "Synthetic ED Physician A"
+  },
+  "scribe_note": {
+    "chief_complaint": "Pelvic pain and vaginal bleeding in early pregnancy.",
+    "hpi": "31-year-old G2P1 with a positive home pregnancy test last week presents with left lower abdominal pain since yesterday and light vaginal bleeding since this evening. LMP about 7 weeks ago. No prior ultrasound this pregnancy. History of chlamydia treated in 2020. Felt lightheaded once when standing.",
+    "exam": "HR 96, BP 112/68. Left lower quadrant tenderness without rebound. Speculum: small amount of dark blood in the vault, cervical os closed. Left adnexal tenderness on bimanual exam.",
+    "assessment_plan": "Pregnancy of unknown location with pain and bleeding; rule out ectopic pregnancy. Quantitative hCG 3,200, above discriminatory zone. Rh positive. Transvaginal ultrasound; OB/GYN aware."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "Where is the pain?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "On the left, low. It started yesterday and it's getting worse."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Have you had an ultrasound yet this pregnancy?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "No, my first appointment isn't until January."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "History of chlamydia infection (2020)"
+    ],
+    "medications": [
+      {
+        "name": "Prenatal vitamin",
+        "sig": "1 tab PO daily",
+        "status": "active"
+      }
+    ],
+    "allergies": [],
+    "labs": [
+      {
+        "name": "Quantitative hCG",
+        "value": "3200",
+        "unit": "mIU/mL",
+        "ref_range": "",
+        "flag": "H",
+        "resulted_at": "2026-12-15T03:35"
+      },
+      {
+        "name": "Hemoglobin",
+        "value": "12.1",
+        "unit": "g/dL",
+        "ref_range": "12.0-15.5",
+        "flag": "",
+        "resulted_at": "2026-12-15T03:35"
+      },
+      {
+        "name": "WBC",
+        "value": "8.8",
+        "unit": "K/uL",
+        "ref_range": "4.0-11.0",
+        "flag": "",
+        "resulted_at": "2026-12-15T03:35"
+      }
+    ],
+    "prior_imaging": [],
+    "surgical_history": [
+      {
+        "id": "SX-1",
+        "procedure": "Cesarean delivery",
+        "date": "2021"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "encounter_id": "UC-015",
+  "setting": "Urgent Care",
+  "arrived_at": "2026-12-15T09:40",
+  "patient": {
+    "mrn": "SYN100015",
+    "age": 63,
+    "sex": "M"
+  },
+  "order": {
+    "order_id": "ORD-5515",
+    "exam": "XR Chest, 2 views",
+    "modality": "XR",
+    "laterality": null,
+    "indication": "Cough",
+    "ordered_at": "2026-12-15T09:58",
+    "ordering_provider": "Synthetic UC Clinician D"
+  },
+  "scribe_note": {
+    "chief_complaint": "Cough and fever.",
+    "hpi": "63-year-old man with COPD presents with 4 days of cough productive of rusty sputum, fevers to 102 F, and right-sided chest pain with deep breaths. Increasing shortness of breath. No hemoptysis. Former smoker, 40 pack-years, quit 2018.",
+    "exam": "T 38.9 C, HR 104, RR 24, SpO2 92% RA. Crackles and bronchial breath sounds at the right base. Scattered expiratory wheezes.",
+    "assessment_plan": "Suspected community-acquired pneumonia, right lower lobe, with possible COPD exacerbation. Chest radiograph. Consider ED transfer if hypoxia worsens."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "How long have you had the cough?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Four days. The stuff I'm coughing up is kind of rust-colored."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "COPD, moderate",
+      "Former tobacco use (40 pack-years)",
+      "Hypertension"
+    ],
+    "medications": [
+      {
+        "name": "Tiotropium",
+        "sig": "18 mcg inhaled daily",
+        "status": "active"
+      },
+      {
+        "name": "Albuterol",
+        "sig": "2 puffs q4h PRN",
+        "status": "active"
+      },
+      {
+        "name": "Amlodipine",
+        "sig": "5 mg PO daily",
+        "status": "active"
+      }
+    ],
+    "allergies": [],
+    "labs": [],
+    "prior_imaging": [
+      {
+        "id": "PI-1",
+        "date": "2025-11-04",
+        "exam": "CT Chest Low-Dose Lung Cancer Screening",
+        "impression": "Emphysema. 4 mm solid right lower lobe nodule, Lung-RADS 2."
+      },
+      {
+        "id": "PI-2",
+        "date": "2024-01-15",
+        "exam": "XR Chest, 2 views",
+        "impression": "Hyperinflation consistent with COPD. No focal consolidation."
+      }
+    ],
+    "surgical_history": []
+  }
+}

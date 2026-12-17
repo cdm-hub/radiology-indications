@@ -1,0 +1,51 @@
+{
+  "model": "reference (hand-written by Claude for demo/testing, not a live model call)",
+  "output": {
+    "indication": "Sudden severe left pelvic pain x4h with nausea and vomiting and a known 5.1 cm left ovarian cyst; evaluate for left ovarian torsion.",
+    "problem_of_concern": "acute left pelvic pain",
+    "evaluate_for": [
+      "left ovarian torsion",
+      "hemorrhagic or ruptured cyst"
+    ],
+    "facts": [
+      {
+        "role": "symptom",
+        "fact": "Sudden severe left pelvic pain",
+        "source": "note",
+        "quote": "sudden severe left lower abdominal and pelvic pain that began about 4 hours ago"
+      },
+      {
+        "role": "side",
+        "fact": "left",
+        "source": "transcript",
+        "quote": "My left side, low down."
+      },
+      {
+        "role": "duration",
+        "fact": "x4h",
+        "source": "note",
+        "quote": "began about 4 hours ago"
+      },
+      {
+        "role": "modifier",
+        "fact": "nausea and vomiting",
+        "source": "note",
+        "quote": "Intermittent waves, with nausea and vomiting."
+      },
+      {
+        "role": "history",
+        "fact": "known 5.1 cm left ovarian cyst",
+        "source": "chart",
+        "quote": "5.1 cm simple-appearing left ovarian cyst"
+      }
+    ],
+    "lateralizing_complaint": true,
+    "documented_side": "left",
+    "order_indication_fit": "nonspecific",
+    "order_fit_explanation": "'Pelvic pain' is generic; the note's concern is left ovarian torsion.",
+    "relevant_prior_imaging_ids": [
+      "PI-1"
+    ],
+    "relevant_surgery_ids": []
+  }
+}

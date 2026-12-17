@@ -1,0 +1,112 @@
+{
+  "encounter_id": "ED-012",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T22:40",
+  "patient": {
+    "mrn": "SYN100012",
+    "age": 58,
+    "sex": "M"
+  },
+  "order": {
+    "order_id": "ORD-5512",
+    "exam": "CTA Chest (pulmonary embolism protocol)",
+    "modality": "CT",
+    "laterality": null,
+    "indication": "Pulmonary embolism suspected",
+    "ordered_at": "2026-12-15T22:52",
+    "ordering_provider": "Synthetic ED Physician B"
+  },
+  "scribe_note": {
+    "chief_complaint": "Chest and back pain.",
+    "hpi": "58-year-old man with poorly controlled hypertension and a known dilated ascending aorta presents with abrupt-onset severe tearing chest pain that radiates to his back between the shoulder blades, starting about 1 hour ago while lifting boxes. Maximal at onset. Diaphoretic. No shortness of breath, no leg swelling, no recent travel or surgery.",
+    "exam": "BP right arm 182/100, left arm 148/86. HR 96. SpO2 98% RA. Diaphoretic. Diminished left radial pulse. Soft diastolic murmur at the left sternal border. No focal neurologic deficit.",
+    "assessment_plan": "High suspicion for acute aortic dissection: abrupt tearing pain, interarm BP difference, pulse deficit, known aortic dilation. Needs CTA chest, abdomen and pelvis with aortic dissection protocol (noncontrast plus arterial phase), not PE protocol. Esmolol for heart rate and BP control. CT surgery notified."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "Describe the pain."
+    },
+    {
+      "speaker": "Patient",
+      "text": "Like something ripped. In my chest and straight through to my back."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Did it come on all at once?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "All at once. Worst pain I've ever had."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Hypertension, uncontrolled",
+      "Dilated ascending aorta",
+      "Tobacco use"
+    ],
+    "medications": [
+      {
+        "name": "Amlodipine",
+        "sig": "10 mg PO daily",
+        "status": "active"
+      },
+      {
+        "name": "Hydrochlorothiazide",
+        "sig": "25 mg PO daily",
+        "status": "active"
+      }
+    ],
+    "allergies": [],
+    "labs": [
+      {
+        "name": "Creatinine",
+        "value": "1.1",
+        "unit": "mg/dL",
+        "ref_range": "0.7-1.3",
+        "flag": "",
+        "resulted_at": "2026-12-15T22:55"
+      },
+      {
+        "name": "eGFR",
+        "value": "77",
+        "unit": "mL/min/1.73m2",
+        "ref_range": ">60",
+        "flag": "",
+        "resulted_at": "2026-12-15T22:55"
+      },
+      {
+        "name": "Troponin I hs",
+        "value": "8",
+        "unit": "ng/L",
+        "ref_range": "<20",
+        "flag": "",
+        "resulted_at": "2026-12-15T22:55"
+      },
+      {
+        "name": "D-dimer",
+        "value": "3.9",
+        "unit": "ug/mL FEU",
+        "ref_range": "<0.5",
+        "flag": "H",
+        "resulted_at": "2026-12-15T22:55"
+      }
+    ],
+    "prior_imaging": [
+      {
+        "id": "PI-1",
+        "date": "2024-04-18",
+        "exam": "CT Chest without contrast",
+        "impression": "Ascending aorta 4.4 cm, mildly dilated. No pulmonary nodules."
+      },
+      {
+        "id": "PI-2",
+        "date": "2025-10-02",
+        "exam": "TTE (echocardiogram)",
+        "impression": "Ascending aorta 4.6 cm. Trileaflet aortic valve with mild aortic regurgitation. LVEF 60%."
+      }
+    ],
+    "surgical_history": []
+  }
+}

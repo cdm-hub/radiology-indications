@@ -1,0 +1,77 @@
+{
+  "encounter_id": "ED-013",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T12:00",
+  "patient": {
+    "mrn": "SYN100013",
+    "age": 27,
+    "sex": "F"
+  },
+  "order": {
+    "order_id": "ORD-5513",
+    "exam": "US Pelvis Transabdominal and Transvaginal with Doppler",
+    "modality": "US",
+    "laterality": null,
+    "indication": "Pelvic pain",
+    "ordered_at": "2026-12-15T12:20",
+    "ordering_provider": "Synthetic ED Physician C"
+  },
+  "scribe_note": {
+    "chief_complaint": "Sudden left pelvic pain.",
+    "hpi": "27-year-old woman with a known left ovarian cyst seen on ultrasound in October presents with sudden severe left lower abdominal and pelvic pain that began about 4 hours ago while exercising. Intermittent waves, with nausea and vomiting. LMP 3 weeks ago. No vaginal bleeding or discharge. No fever.",
+    "exam": "T 37.2 C, HR 108. Left lower quadrant and left adnexal tenderness with guarding. Pelvic exam: left adnexal fullness and tenderness, no cervical motion tenderness.",
+    "assessment_plan": "Concern for left ovarian torsion given known cyst and sudden onset. hCG negative. Pelvic ultrasound with Doppler; gynecology consulted."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "Which side is the pain on?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "My left side, low down. It hit me all of a sudden on the bike."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Have you had this before?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "They told me in October I had a cyst on that ovary."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Left ovarian cyst"
+    ],
+    "medications": [],
+    "allergies": [],
+    "labs": [
+      {
+        "name": "hCG",
+        "value": "Negative",
+        "unit": "",
+        "ref_range": "Negative",
+        "flag": "",
+        "resulted_at": "2026-12-15T12:15"
+      },
+      {
+        "name": "WBC",
+        "value": "10.2",
+        "unit": "K/uL",
+        "ref_range": "4.0-11.0",
+        "flag": "",
+        "resulted_at": "2026-12-15T12:15"
+      }
+    ],
+    "prior_imaging": [
+      {
+        "id": "PI-1",
+        "date": "2026-10-21",
+        "exam": "US Pelvis Transvaginal",
+        "impression": "5.1 cm simple-appearing left ovarian cyst. Normal right ovary. Normal uterus."
+      }
+    ],
+    "surgical_history": []
+  }
+}

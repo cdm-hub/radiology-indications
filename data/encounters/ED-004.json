@@ -1,0 +1,90 @@
+{
+  "encounter_id": "ED-004",
+  "setting": "ED",
+  "arrived_at": "2026-12-15T16:40",
+  "patient": {
+    "mrn": "SYN100004",
+    "age": 19,
+    "sex": "F"
+  },
+  "order": {
+    "order_id": "ORD-5504",
+    "exam": "US Abdomen Limited (appendix)",
+    "modality": "US",
+    "laterality": null,
+    "indication": "Abdominal pain",
+    "ordered_at": "2026-12-15T17:15",
+    "ordering_provider": "Synthetic ED Physician A"
+  },
+  "scribe_note": {
+    "chief_complaint": "Abdominal pain.",
+    "hpi": "19-year-old woman with no past medical history presents with abdominal pain that started around her belly button yesterday evening, about 18 hours ago, and has moved to the right lower abdomen. Associated anorexia and one episode of vomiting. Subjective fevers. Last menstrual period 2 weeks ago, normal. No vaginal discharge or bleeding. No urinary symptoms.",
+    "exam": "T 38.1 C, HR 102, BP 118/72. Tenderness at McBurney's point with voluntary guarding. Positive Rovsing sign. No CVA tenderness.",
+    "assessment_plan": "Concerning for acute appendicitis. Ovarian torsion and tubo-ovarian pathology less likely but on differential. hCG negative. Ultrasound of the appendix first given age; if nondiagnostic, CT abdomen/pelvis with contrast."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "Show me where it started."
+    },
+    {
+      "speaker": "Patient",
+      "text": "Around here, by my belly button, last night. Now it's all down here on the right."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Are you hungry at all?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "No, I couldn't eat anything. I threw up once this morning."
+    }
+  ],
+  "chart": {
+    "problem_list": [],
+    "medications": [
+      {
+        "name": "Norgestimate-ethinyl estradiol",
+        "sig": "1 tab PO daily",
+        "status": "active"
+      }
+    ],
+    "allergies": [],
+    "labs": [
+      {
+        "name": "WBC",
+        "value": "13.4",
+        "unit": "K/uL",
+        "ref_range": "4.0-11.0",
+        "flag": "H",
+        "resulted_at": "2026-12-15T17:00"
+      },
+      {
+        "name": "hCG",
+        "value": "Negative",
+        "unit": "",
+        "ref_range": "Negative",
+        "flag": "",
+        "resulted_at": "2026-12-15T17:00"
+      },
+      {
+        "name": "Creatinine",
+        "value": "0.7",
+        "unit": "mg/dL",
+        "ref_range": "0.5-1.0",
+        "flag": "",
+        "resulted_at": "2026-12-15T17:00"
+      },
+      {
+        "name": "eGFR",
+        "value": ">90",
+        "unit": "mL/min/1.73m2",
+        "ref_range": ">60",
+        "flag": "",
+        "resulted_at": "2026-12-15T17:00"
+      }
+    ],
+    "prior_imaging": [],
+    "surgical_history": []
+  }
+}

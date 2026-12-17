@@ -1,0 +1,78 @@
+{
+  "encounter_id": "UC-008",
+  "setting": "Urgent Care",
+  "arrived_at": "2026-12-15T11:20",
+  "patient": {
+    "mrn": "SYN100008",
+    "age": 52,
+    "sex": "F"
+  },
+  "order": {
+    "order_id": "ORD-5508",
+    "exam": "XR Wrist, 3+ views",
+    "modality": "XR",
+    "laterality": "left",
+    "indication": "Trauma",
+    "ordered_at": "2026-12-15T11:35",
+    "ordering_provider": "Synthetic UC Clinician D"
+  },
+  "scribe_note": {
+    "chief_complaint": "Left wrist pain after a fall.",
+    "hpi": "52-year-old woman with osteopenia slipped on ice this morning about 2 hours ago and fell onto her outstretched left hand. Immediate pain and swelling at the left wrist. No numbness or tingling. Did not hit her head. Right-hand dominant.",
+    "exam": "Left wrist: swelling and tenderness over the distal radius dorsally. Anatomic snuffbox tenderness. Pain with axial loading of the thumb. Radial pulse 2+, sensation intact in median, ulnar and radial distributions. No elbow tenderness.",
+    "assessment_plan": "Fall on outstretched hand. Evaluate for distal radius fracture and scaphoid fracture given snuffbox tenderness. Three-view left wrist with scaphoid view. Thumb spica splint if radiographs negative, repeat imaging in 10-14 days."
+  },
+  "transcript": [
+    {
+      "speaker": "Clinician",
+      "text": "How did you land?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "I put my left hand out to catch myself on the ice."
+    },
+    {
+      "speaker": "Clinician",
+      "text": "Does it hurt when I press here?"
+    },
+    {
+      "speaker": "Patient",
+      "text": "Ow, yes, right there at the base of my thumb."
+    }
+  ],
+  "chart": {
+    "problem_list": [
+      "Osteopenia",
+      "Hypothyroidism"
+    ],
+    "medications": [
+      {
+        "name": "Levothyroxine",
+        "sig": "75 mcg PO daily",
+        "status": "active"
+      },
+      {
+        "name": "Calcium carbonate-vitamin D",
+        "sig": "600 mg-400 IU PO BID",
+        "status": "active"
+      }
+    ],
+    "allergies": [],
+    "labs": [],
+    "prior_imaging": [
+      {
+        "id": "PI-1",
+        "date": "2025-06-12",
+        "exam": "DXA scan",
+        "impression": "Osteopenia. Lowest T-score -2.1 at the left femoral neck."
+      }
+    ],
+    "surgical_history": [
+      {
+        "id": "SX-1",
+        "procedure": "Bilateral tubal ligation",
+        "date": "2005"
+      }
+    ]
+  }
+}
