@@ -15,7 +15,7 @@ Next to the sentence it shows:
 - **Context panel**: the same 8 boxes in the same place for every exam. They are prior relevant imaging (with impressions), anticoagulants/antiplatelets, creatinine/eGFR, WBC/lactate, pregnancy status, cancer history, relevant surgeries, and contrast allergy. A box with nothing in it says so. Abnormal or important values are highlighted.
 - **Sources tab**: each fact in the sentence with the exact quote it came from. Each quote is **automatically checked** against the note, transcript, and chart. ✓ means it was found word for word, ✗ means it wasn't.
 
-![Worklist view](docs/screenshot.png)
+![Cockpit view](docs/screenshot.png)
 
 All patients are **synthetic**. No real PHI is in this repository.
 
