@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Indications · v1</title>
+<style>
+:root{
+  --bg:#0a0c0f; --panel:#11151a; --panel2:#161b22; --line:#1f262f; --text:#d9dee6; --dim:#7b8592; --faint:#4a525d;
+  --orange:#ff9f2e; --red:#ff4f4f; --yellow:#f3d23c; --blue:#4cc3ff; --green:#3ddc84;
+  --mono: ui-monospace, "SF Mono", Menlo, monospace;
+}
+*{box-sizing:border-box} html,body{margin:0;height:100%;background:var(--bg);color:var(--text);
+  font:14px/1.4 -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif; -webkit-font-smoothing:antialiased}
+.app{display:grid;grid-template-columns:300px 1fr;height:100vh}
+/* rail */
+.rail{border-right:1px solid var(--line);overflow-y:auto;background:#0c0f13}
+.rail h1{font:600 11px/1 var(--mono);letter-spacing:.14em;color:var(--dim);margin:0;padding:14px 14px 10px;display:flex;justify-content:space-between}
+.row{display:grid;grid-template-columns:4px 40px 1fr auto;gap:0 8px;padding:7px 10px 7px 0;cursor:pointer;border-bottom:1px solid #12161c;align-items:center}
+.row .stripe{grid-row:1/3;align-self:stretch;border-radius:0 2px 2px 0}
+.row .t{font:12px var(--mono);color:var(--dim)}
+.row .ex{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .pt{grid-column:2;font:11px var(--mono);color:var(--faint)}
+.row .oi{font-size:11px;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .lamps{grid-row:1/3;grid-column:4;display:grid;grid-template-columns:repeat(2,7px);gap:3px}
+.lamp{width:7px;height:7px;border-radius:2px;background:#1b2028}
+.row.sel{background:#18202b}
+.row.sel .ex{color:#fff}
+.row:hover{background:#141a22}
+/* main */
+.main{display:grid;grid-template-rows:auto auto auto 1fr;overflow:hidden;padding:18px 24px 0}
+.hdr{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.exam{font-size:22px;font-weight:650;letter-spacing:-.01em}
+.tag{font:600 11px/1 var(--mono);letter-spacing:.08em;padding:5px 7px;border-radius:3px;border:1px solid var(--line);color:var(--dim)}
+.tag.on{color:#cfe8ff;border-color:#2b4c6b;background:#10202f}
+.meta{margin-left:auto;font:12px var(--mono);color:var(--dim)}
+/* annunciator */
+.ann{display:grid;grid-template-columns:150px repeat(4,1fr);gap:8px;margin-top:14px}
+.gauge{display:flex;gap:6px;align-items:stretch}
+.gauge div{flex:1;border:1px solid var(--line);border-radius:4px;text-align:center;padding:4px 0}
+.gauge small{display:block;font:600 9px/1 var(--mono);letter-spacing:.12em;color:var(--dim);margin-bottom:3px}
+.gauge b{font:700 20px/1 var(--mono)}
+.gauge.bad div{border-color:var(--red);color:var(--red)}
+.an{border:1px solid var(--line);border-radius:4px;display:flex;align-items:center;justify-content:center;
+  font:700 11px/1.1 var(--mono);letter-spacing:.1em;color:#2a313b;background:#0d1014;text-align:center;padding:0 6px}
+.an.orange{color:#1a0f00;background:var(--orange);border-color:var(--orange)}
+.an.red{color:#fff;background:var(--red);border-color:var(--red)}
+.an.yellow{color:#1a1600;background:var(--yellow);border-color:var(--yellow)}
+.an.blue{color:#00131f;background:var(--blue);border-color:var(--blue)}
+/* indication */
+.ind{margin-top:14px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 20px}
+.sent{font-size:24px;line-height:1.38;font-weight:450;color:#eef2f7;letter-spacing:-.005em}
+.evk{color:var(--dim);font-weight:400}
+.evt{color:#fff;font-weight:650}
+.side{text-decoration:underline;text-decoration-color:var(--blue);text-underline-offset:4px;text-decoration-thickness:2px}
+.side.bad{text-decoration-color:var(--red);color:#ffd0d0}
+.ord{margin-top:10px;font-size:13px;color:var(--dim);display:flex;gap:16px;flex-wrap:wrap}
+.ord s{color:#b07a7a}
+.ord .why{color:#c9a46a}
+/* instruments */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,132px);gap:8px;margin-top:14px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:9px 12px;overflow:hidden;position:relative}
+.box h3{margin:0 0 6px;font:600 10.5px/1 var(--mono);letter-spacing:.1em;color:var(--dim);text-transform:uppercase;display:flex;justify-content:space-between}
+.box h3 i{width:8px;height:8px;border-radius:50%;background:#20262f}
+.box.alert{border-color:#6b4a12;background:#19140b}
+.box.alert h3{color:var(--orange)} .box.alert h3 i{background:var(--orange);box-shadow:0 0 6px var(--orange)}
+.box.muted{opacity:.5}
+.box.empty .l{color:var(--faint)}
+.l{font-size:13px;line-height:1.35}
+.l+.l{margin-top:3px}
+.rd{display:flex;align-items:baseline;gap:6px;margin-bottom:2px}
+.rd .n{font:11px var(--mono);color:var(--dim);width:48px}
+.rd .v{font:600 20px/1.1 var(--mono)}
+.rd .u{font-size:11px;color:var(--dim)}
+.rd .f{font:700 11px var(--mono);color:var(--orange)}
+.rd .r{font:10px var(--mono);color:var(--faint);margin-left:auto}
+.note{position:absolute;bottom:7px;left:12px;font:10px var(--mono);color:var(--dim);letter-spacing:.04em}
+.box.alert .note{color:var(--orange)}
+.prior{font-size:12.5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.prior b{font:600 11px var(--mono);color:var(--dim);font-weight:500}
+/* evidence */
+.ev{margin-top:14px;border-top:1px solid var(--line);overflow-y:auto;padding:8px 0 20px}
+.tabs{display:flex;gap:4px;margin-bottom:8px}
+.tabs button{all:unset;cursor:pointer;font:600 11px var(--mono);letter-spacing:.08em;color:var(--dim);padding:4px 8px;border-radius:3px}
+.tabs button.on{color:#fff;background:#1b2330}
+.tabs kbd{font:10px var(--mono);color:var(--faint);margin-left:4px}
+.fact{display:grid;grid-template-columns:18px 80px 1fr;gap:8px;font-size:13px;padding:3px 0}
+.fact .ok{color:var(--green)} .fact .no{color:var(--red)}
+.fact .role{font:11px var(--mono);color:var(--dim);text-transform:uppercase;padding-top:2px}
+.fact q{color:var(--dim);quotes:"“" "”"}
+.fact .src{font:10px var(--mono);color:var(--faint);margin-left:6px}
+.txt p{margin:0 0 8px;max-width:110ch;font-size:13.5px} .txt b{color:var(--dim);font-weight:600}
+.keys{position:fixed;right:14px;bottom:10px;font:10px var(--mono);color:var(--faint)}
+.mode{font:600 10px var(--mono);cursor:pointer;color:var(--dim)} .mode b{color:var(--blue)}
+.empty-main{padding:60px;color:var(--dim)}
+button.go{all:unset;cursor:pointer;border:1px solid var(--blue);color:var(--blue);padding:6px 12px;border-radius:4px;font:600 12px var(--mono)}
+</style>
+</head>
+<body>
+<div class="app">
+  <nav class="rail" id="rail"></nav>
+  <main class="main" id="main"></main>
+</div>
+<div class="keys">↑↓ study · 1 sources · 2 note · 3 transcript · L live/demo</div>
+<script src="common.js"></script>
+<script>
+State.tab = "src";
+
+function renderRail() {
+  const r = document.getElementById("rail");
+  r.innerHTML = `<h1><span>WORKLIST · ${State.studies.length}</span><span class="mode" onclick="toggleMode()">${State.mode === "live" ? "<b>LIVE</b>" : "DEMO"}</span></h1>` +
+    State.studies.map((s, i) => {
+      const o = s.encounter.order, p = s.encounter.patient, top = topFlag(s), k = flagKinds(s);
+      const lamps = FLAG_ORDER.map(f => `<span class="lamp" style="${k.has(f) ? `background:var(--${FLAG_COLOR[f]})` : ""}"></span>`).join("");
+      return `<div class="row${i === State.idx ? " sel" : ""}" data-i="${i}">
+        <span class="stripe" style="background:${top ? `var(--${FLAG_COLOR[top.kind]})` : "transparent"}"></span>
+        <span class="t">${hhmm(o.ordered_at)}</span><span class="ex">${esc(shortExam(o))}</span>
+        <span class="lamps">${lamps}</span>
+        <span class="pt">${p.age}${p.sex} ${s.encounter.setting === "ED" ? "ED" : "UC"}</span><span class="oi">${esc(o.indication)}</span>
+      </div>`;
+    }).join("");
+  r.querySelectorAll(".row").forEach(el => el.onclick = () => { State.idx = +el.dataset.i; render(); });
+  r.querySelector(".sel")?.scrollIntoView({block: "nearest"});
+}
+
+function boxHTML(c, i) {
+  const cls = ["box", c.alert ? "alert" : "", c.muted ? "muted" : "", c.empty ? "empty" : ""].join(" ");
+  let body;
+  if (i === 0 && !c.empty) {
+    body = c.lines.map(l => { const [d, rest] = l.split(" · "); return `<div class="prior"><b>${esc(d)}</b> ${esc(rest)}</div>`; }).join("");
+  } else if (c.readings.length) {
+    const rds = c.readings.map(r => `<div class="rd"><span class="n">${esc(r.name)}</span><span class="v">${esc(r.value)}</span><span class="u">${esc(r.unit.replace("mL/min/1.73m2", ""))}</span><span class="f">${esc(r.flag)}</span><span class="r">${esc(r.ref)}</span></div>`).join("");
+    const other = c.lines.filter(l => !c.readings.some(r => l.startsWith(r.name + " "))).map(l => `<div class="l">${esc(l)}</div>`).join("");
+    body = other + rds;
+  } else {
+    body = c.lines.map(l => `<div class="l">${esc(l)}</div>`).join("");
+  }
+  return `<div class="${cls}" title="${esc(c.lines.join("\n"))}"><h3>${esc(c.label)}<i></i></h3>${body}${c.note ? `<div class="note">${esc(c.note)}</div>` : ""}</div>`;
+}
+
+function evidenceHTML(s) {
+  const e = s.encounter, v = s.view;
+  const tab = t => `<button class="${State.tab === t[0] ? "on" : ""}" data-t="${t[0]}">${t[1]}<kbd>${t[2]}</kbd></button>`;
+  let body = "";
+  if (State.tab === "src") {
+    body = v.facts.map(f => `<div class="fact"><span class="${f.verified ? "ok" : "no"}">${f.verified ? "✓" : "✗"}</span><span class="role">${esc(f.role)}</span><span>${esc(f.fact)} <q>${esc(f.quote)}</q><span class="src">${esc(f.source)}</span></span></div>`).join("");
+  } else if (State.tab === "note") {
+    const n = e.scribe_note;
+    body = `<div class="txt"><p><b>CC</b> ${esc(n.chief_complaint)}</p><p><b>HPI</b> ${esc(n.hpi)}</p><p><b>Exam</b> ${esc(n.exam)}</p><p><b>A/P</b> ${esc(n.assessment_plan)}</p></div>`;
+  } else {
+    body = `<div class="txt">${e.transcript.map(t => `<p><b>${esc(t.speaker)}</b> ${esc(t.text)}</p>`).join("")}</div>`;
+  }
+  return `<div class="ev"><div class="tabs">${tab(["src", "SOURCES", 1])}${tab(["note", "NOTE", 2])}${tab(["tx", "TRANSCRIPT", 3])}</div>${body}</div>`;
+}
+
+function renderMain() {
+  const s = State.studies[State.idx], m = document.getElementById("main");
+  const e = s.encounter, o = e.order, p = e.patient, v = s.view;
+  const head = `<div class="hdr"><span class="exam">${esc(o.exam)}</span>
+    ${o.laterality ? `<span class="tag on">${o.laterality.toUpperCase()}</span>` : ""}
+    <span class="tag${v && v.contrast ? " on" : ""}">${v ? contrastLabel(v.contrast) : ""}</span>
+    <span class="meta">${p.age} ${p.sex} · ${e.setting === "ED" ? "ED" : "UC"} · ${hhmm(o.ordered_at)} · ${esc(p.mrn)}</span></div>`;
+  if (!v) {
+    m.innerHTML = head + `<div class="empty-main">No live indication yet for ${esc(s.id)}. <button class="go" onclick="gen()">Generate (G)</button></div><div></div><div></div>`;
+    return;
+  }
+  const k = flagKinds(s), byKind = Object.fromEntries(v.flags.map(f => [f.kind, f]));
+  const mismatch = k.has("side_mismatch");
+  const ann = `<div class="ann"><div class="gauge${mismatch ? " bad" : ""}"><div><small>ORDER</small><b>${sideOf(o)}</b></div><div><small>NOTE</small><b>${noteSide(v)}</b></div></div>` +
+    FLAG_ORDER.map(f => `<div class="an ${k.has(f) ? FLAG_COLOR[f] : ""}" title="${esc(byKind[f]?.detail || "")}">${FLAG_NAME[f]}</div>`).join("") + `</div>`;
+  const differs = k.has("differs_from_order");
+  const detail = v.flags.filter(f => f.kind !== "order_nonspecific" && f.kind !== "differs_from_order").map(f => f.detail);
+  const ord = `<div class="ord"><span>Ordered as: ${differs ? `<s>${esc(o.indication)}</s> <span class="why">${esc(v.output.order_fit_explanation)}</span>` : esc(o.indication)}</span>${detail.map(d => `<span>${esc(d)}</span>`).join("")}</div>`;
+  m.innerHTML = head + ann +
+    `<div><div class="ind"><div class="sent">${sentenceHTML(s)}</div>${ord}</div>
+     <div class="grid">${v.context.map(boxHTML).join("")}</div></div>` + evidenceHTML(s);
+  m.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { State.tab = b.dataset.t; renderMain(); });
+}
+
+function render() { renderRail(); renderMain(); syncHash(); }
+async function toggleMode() { await load(State.mode === "live" ? "demo" : "live"); render(); }
+async function gen() {
+  const s = State.studies[State.idx];
+  document.getElementById("main").insertAdjacentHTML("beforeend", `<div class="keys" style="bottom:30px">Generating ${s.id}…</div>`);
+  try { await generate(s.id); } catch (err) { alert(err.message); }
+  render();
+}
+const move = d => { State.idx = Math.max(0, Math.min(State.studies.length - 1, State.idx + d)); render(); };
+bindKeys({ArrowDown: () => move(1), ArrowUp: () => move(-1), j: () => move(1), k: () => move(-1),
+  "1": () => { State.tab = "src"; renderMain(); }, "2": () => { State.tab = "note"; renderMain(); }, "3": () => { State.tab = "tx"; renderMain(); },
+  l: toggleMode, L: toggleMode, g: () => State.mode === "live" && gen()});
+load("demo").then(() => { pickFromHash(); render(); });
+</script>
+</body>
+</html>

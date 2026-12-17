@@ -92,3 +92,14 @@ def test_generator_request_shape(monkeypatch):
     assert seen["model"] == "claude-opus-5-5"
     assert seen["output_format"] is IndicationOutput
     assert "reference_output" not in seen["messages"][0]["content"]
+
+
+def test_contrast_aware_context():
+    ctx = {c.label: c for c in view("ED-001").context}  # non-contrast head CT
+    assert ctx["Creatinine / eGFR"].muted and not ctx["Creatinine / eGFR"].alert
+    ctx = {c.label: c for c in view("ED-009").context}  # stone CT w/o contrast, iodinated allergy on file
+    assert ctx["Contrast allergy"].muted and not ctx["Contrast allergy"].alert
+    ctx = {c.label: c for c in view("ED-014").context}  # MRI with gadolinium, gadolinium allergy
+    assert ctx["Contrast allergy"].alert
+    ctx = {c.label: c for c in view("UC-008").context}  # wrist radiograph, hCG not resulted
+    assert not ctx["Pregnancy status"].alert

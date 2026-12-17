@@ -21,6 +21,18 @@ All patients are **synthetic**. No real PHI is in this repository.
 
 ---
 
+## Cockpit view (recommended)
+
+Double-click **`Start Cockpit.command`** in Finder (the first run sets itself up). It opens <http://localhost:8765> in your browser. Or from Terminal: `.venv/bin/python -m cockpit.server`.
+
+- **↑ / ↓** (or j / k) move through the worklist. **1 2 3 4** switch Sources, Note, Transcript, All priors. **L** toggles Demo/Live; **G** generates the current study in Live mode.
+- Four warning lights sit in fixed slots and stay dark unless they apply. ORDER and NOTE show the side as a letter.
+- The 8 context boxes never move. Top row: what you read with (priors, surgery, cancer, WBC/lactate). Bottom row: protocol and safety (anticoag, Cr/eGFR, pregnancy, contrast allergy).
+- **Amber = could change the protocol or safety**: anticoagulation, eGFR below 45 (iodinated) or 30 (gadolinium) when IV contrast is ordered, a contrast allergy matching the agent ordered, and pregnancy unknown or positive before CT, non-extremity radiographs or gadolinium. Items that don't affect the exam as ordered are dimmed with the reason.
+- Earlier design versions are kept at `/v1.html` to `/v4.html` for comparison; screenshots are in `docs/iterations/`.
+
+The Streamlit app below still works.
+
 ## Run it on a Mac (no coding needed)
 
 You need Python 3.10 or newer. Check with `python3 --version` in Terminal. If it's missing, install it from <https://www.python.org/downloads/> or with `brew install python`.

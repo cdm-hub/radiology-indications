@@ -153,10 +153,24 @@ class Flag(BaseModel):
     detail: str
 
 
+class Reading(BaseModel):
+    """A lab value laid out for an instrument readout."""
+
+    name: str
+    value: str
+    unit: str = ""
+    flag: str = ""
+    ref: str = ""
+
+
 class ContextItem(BaseModel):
     label: str
     lines: list[str]  # "Not documented" when empty
-    alert: bool = False  # highlight (e.g. on anticoagulant, eGFR < 30, contrast allergy)
+    alert: bool = False  # highlight (e.g. on anticoagulant, eGFR < 45 before contrast, contrast allergy)
+    empty: bool = False  # nothing on file / nothing relevant
+    muted: bool = False  # present but does not affect this exam as ordered (e.g. eGFR for a non-contrast CT)
+    note: str = ""  # short reason shown with a muted or alert box
+    readings: list[Reading] = []
 
 
 class VerifiedFact(SourcedFact):
@@ -169,5 +183,6 @@ class StudyView(BaseModel):
     facts: list[VerifiedFact]
     flags: list[Flag]
     context: list[ContextItem]  # always the same 8 items, same order
+    contrast: Optional[str] = None  # IV contrast agent of the exam as ordered: iodinated / gadolinium / None
     output_origin: Literal["live", "reference"]
     model: str = ""
