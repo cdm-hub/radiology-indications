@@ -6,3 +6,5 @@ venv/
 data/live_outputs/
 .pytest_cache/
 .DS_Store
+data/feedback.jsonl
+.certs/

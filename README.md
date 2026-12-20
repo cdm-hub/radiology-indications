@@ -15,45 +15,30 @@ Next to the sentence it shows:
 - **Context panel**: the same 8 boxes in the same place for every exam. They are prior relevant imaging (with impressions), anticoagulants/antiplatelets, creatinine/eGFR, WBC/lactate, pregnancy status, cancer history, relevant surgeries, and contrast allergy. A box with nothing in it says so. Abnormal or important values are highlighted.
 - **Sources tab**: each fact in the sentence with the exact quote it came from. Each quote is **automatically checked** against the note, transcript, and chart. ✓ means it was found word for word, ✗ means it wasn't.
 
-![Cockpit view](docs/screenshot.png)
+![Indication view](docs/screenshot.png)
 
 All patients are **synthetic**. No real PHI is in this repository.
 
 ---
 
-## Cockpit view (recommended)
+## Run it
 
-Double-click **`Start Cockpit.command`** in Finder (the first run sets itself up). It opens <http://localhost:8765> in your browser. Or from Terminal: `.venv/bin/python -m cockpit.server`.
+Double-click **`Start Cockpit.command`** in Finder (the first run sets itself up). It opens <http://localhost:8765>. Or from Terminal: `.venv/bin/python -m cockpit.server`.
 
-- **↑ / ↓** (or j / k) move through the worklist. **1 2 3 4** switch Sources, Note, Transcript, All priors. **L** toggles Demo/Live; **G** generates the current study in Live mode.
-- Four warning lights sit in fixed slots and stay dark unless they apply. ORDER and NOTE show the side as a letter.
-- The 8 context boxes never move. Top row: what you read with (priors, surgery, cancer, WBC/lactate). Bottom row: protocol and safety (anticoag, Cr/eGFR, pregnancy, contrast allergy).
-- **Amber = could change the protocol or safety**: anticoagulation, eGFR below 45 (iodinated) or 30 (gadolinium) when IV contrast is ordered, a contrast allergy matching the agent ordered, and pregnancy unknown or positive before CT, non-extremity radiographs or gadolinium. Items that don't affect the exam as ordered are dimmed with the reason.
-- Earlier design versions are kept at `/v1.html` to `/v4.html` for comparison; screenshots are in `docs/iterations/`.
-
-The Streamlit app below still works.
-
-## Run it on a Mac (no coding needed)
-
-You need Python 3.10 or newer. Check with `python3 --version` in Terminal. If it's missing, install it from <https://www.python.org/downloads/> or with `brew install python`.
+First-time setup by hand, if you prefer (Python 3.10+):
 
 ```bash
-# 1. Get the code (or download the ZIP from GitHub and unzip it)
 git clone https://github.com/cdm-hub/radiology-indications.git
 cd radiology-indications
-
-# 2. One-time setup
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-
-# 3. Start the app (opens in your browser)
-streamlit run app.py
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python -m cockpit.server
 ```
 
-The app opens in **Demo mode**. Demo mode shows reference outputs for all 20 cases and needs no API key. Click a row in the worklist to open that study.
+**The page.** One sentence, big. A flag appears above it only when something is wrong (side mismatch, differs from order, side missing, side from note). Click any phrase in the sentence to see the exact quote it came from (← → step through them). Below it, the same 8 slots for every exam: priors, surgery, cancer, WBC/lactate on top; anticoag, Cr/eGFR, pregnancy, contrast allergy below. Amber means it could change the protocol or safety. Press **space** for the note, transcript and priors, with the quoted text highlighted. **Y / N** records whether the sentence was accurate (saved to `data/feedback.jsonl`). **↑ / ↓** move through the worklist; click DEMO to switch to Live.
 
-Next time, just run `cd radiology-indications && source .venv/bin/activate && streamlit run app.py`.
+## Try it with Epic
+
+See **[docs/EPIC.md](docs/EPIC.md)**: a local FHIR server with the 20 cases (works now), Epic's public sandbox (needs a free fhir.epic.com app registration), and a CDS Hooks service that suggests the indication when the order is signed.
 
 ### Live mode (Claude writes the indications)
 
@@ -75,7 +60,7 @@ open -e .env          # paste your key after ANTHROPIC_API_KEY=, then save
 
 `.env` is listed in `.gitignore`, so your key is never committed.
 
-Then, in the app, expand the sidebar (`>>` at top left), choose **Live (Claude)**, and click **Generate all**, or open a study and click **Generate with Claude**. Live results are saved in `data/live_outputs/` (also not committed).
+Then click **DEMO** at the top of the worklist to switch to **LIVE**, open a study and click **Write indication**. Live results are saved in `data/live_outputs/` (also not committed).
 
 To run every case from Terminal and compare Claude's flags and side with the reference outputs:
 
@@ -127,7 +112,7 @@ data source ──► Encounter ──► Claude (structured output) ──► I
                                  • order fit                        context panel
                                  • relevant prior/surgery IDs       │
                                                                     ▼
-                                                         Streamlit worklist view
+                                                         cockpit page / Epic (SMART) / CDS Hooks card
 ```
 
 Claude only makes the **judgment calls**: what the problem is, how to phrase the sentence, which side the note documents, whether the order's indication fits, and which priors and surgeries matter. Everything else is plain Python rules, so it's predictable and auditable:
@@ -144,14 +129,15 @@ Claude only makes the **judgment calls**: what the problem is, how to phrase the
 | `indication/flags.py` | Flags and quote verification |
 | `indication/context.py` | The fixed 8-box context panel |
 | `indication/data_source.py` | Loads encounters; swap this for real data |
-| `app.py` | The worklist UI |
+| `cockpit/` | The page and its local server |
+| `ehr/` | Epic: SMART sign-in, FHIR mapping, local FHIR server, CDS Hooks |
 | `scripts/run_all.py` | Run Claude on all cases and compare with the reference outputs |
 | `tests/` | `python -m pytest` |
 
-### Plugging in real data later
+### Real data
 
-Write a class with `list_ids()` and `get(id) -> Encounter` (see `indication/data_source.py`) that maps the Abridge note and transcript plus FHIR `ServiceRequest`, `Condition`, `MedicationRequest`, `AllergyIntolerance`, `Observation`, `DiagnosticReport` and `Procedure` into the `Encounter` format. Nothing else needs to change.
+FHIR is done: `ehr/fhir_source.py` reads any FHIR R4 server (Epic included) into the `Encounter` format. In Epic, an Abridge note is filed as a clinical note, so it arrives through DocumentReference like any other note. The raw Abridge transcript is not in Epic; if Abridge's API can supply it, file it as a note typed "transcript" or add a source next to `ehr/fhir_source.py`.
 
 ### Out of scope for this version
 
-Protocol/appropriateness checking, Epic integration, and formal accuracy metrics.
+Protocol/appropriateness checking, production Epic deployment, and formal accuracy metrics.
